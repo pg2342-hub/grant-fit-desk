@@ -1,0 +1,722 @@
+{
+  "id": 356893,
+  "revision": 1,
+  "opportunityNumber": "PAR-25-144",
+  "opportunityTitle": "Dissemination and Implementation Research in Health (R01 Clinical Trial Optional)",
+  "owningAgencyCode": "HHS-NIH11",
+  "listed": "L",
+  "publisherUid": "85078724978857742224107944047325102090",
+  "flag2006": "N",
+  "opportunityCategory": {
+    "category": "D",
+    "description": "Discretionary"
+  },
+  "synopsis": {
+    "opportunityId": 356893,
+    "version": 2,
+    "agencyCode": "HHS-NIH11",
+    "agencyName": "National Institutes of Health",
+    "agencyPhone": "301-402-2541",
+    "agencyAddressDesc": "See Section VII. Agency Contacts within the full opportunity announcement for all other inquires.",
+    "agencyDetails": {
+      "code": "NIH",
+      "seed": "HHS-NIH11",
+      "agencyName": "National Institutes of Health",
+      "agencyCode": "HHS-NIH11",
+      "topAgencyCode": "HHS"
+    },
+    "topAgencyDetails": {
+      "code": "HHS",
+      "seed": "HHS",
+      "agencyName": "Department of Health and Human Services",
+      "agencyCode": "HHS",
+      "topAgencyCode": "HHS"
+    },
+    "agencyContactPhone": "301-402-2541",
+    "agencyContactName": "National Institutes of Health",
+    "agencyContactDesc": "NIH Grants Information\r\ngrantsinfo@nih.gov",
+    "agencyContactEmail": "grantsinfo@nih.gov",
+    "agencyContactEmailDesc": "See Section VII. Agency Contacts within the full opportunity announcement for all other inquires.",
+    "synopsisDesc": "<p>The purpose of this Notice of Funding Opportunity (NOFO) is to support studies that will identify, develop, and/or test strategies for overcoming barriers to the adoption, adaptation, integration, sustainability, scale-up, and spread of evidence-based interventions, practices, programs, tools, treatments, guidelines, and policies (hereafter referred to as evidence-based interventions). Conversely, there is a benefit in understanding circumstances that create a need to stop or reduce (de-implement) the use of practices that are ineffective, unproven, low-value, or harmful. In addition, studies to advance dissemination and implementation research methods and measures are encouraged. Applications that focus on re-implementation of evidence-based health services that may be disrupted amidst disasters (e.g., pandemics) remain relevant. All applications must be within the scope of the mission of one of the Institutes/Centers listed above.</p>",
+    "responseDate": "Jan 07, 2028 12:00:00 AM EST",
+    "responseDateDesc": "",
+    "fundingDescLinkUrl": "http://grants.nih.gov/grants/guide/pa-files/PAR-25-144.html",
+    "fundingDescLinkDesc": "https://grants.nih.gov/grants/guide/pa-files/PAR-25-144.html",
+    "postingDate": "Oct 29, 2024 12:00:00 AM EDT",
+    "archiveDate": "Feb 12, 2028 12:00:00 AM EST",
+    "costSharing": false,
+    "awardCeiling": "none",
+    "awardFloor": "none",
+    "applicantEligibilityDesc": "Other Eligible Applicants include the following: Alaska Native and Native Hawaiian Serving Institutions; Asian American Native American Pacific Islander Serving Institutions (AANAPISISs); Eligible Agencies of the Federal Government; Faith-based or Community-based Organizations; Hispanic-serving Institutions; Historically Black Colleges and Universities (HBCUs); Indian/Native American Tribal Governments (Other than Federally Recognized); Non-domestic (non-U.S.) Entities (Foreign Organizations); Regional Organizations; Tribally Controlled Colleges and Universities (TCCUs) ; U.S. Territory or Possession.",
+    "sendEmail": "N",
+    "createTimeStamp": "Mar 31, 2025 09:46:29 AM EDT",
+    "modComments": "Description updated",
+    "createdDate": "Oct 29, 2024 12:20:53 PM EDT",
+    "lastUpdatedDate": "Mar 31, 2025 09:46:29 AM EDT",
+    "applicantTypes": [
+      {
+        "id": "20",
+        "description": "Private institutions of higher education"
+      },
+      {
+        "id": "00",
+        "description": "State governments"
+      },
+      {
+        "id": "04",
+        "description": "Special district governments"
+      },
+      {
+        "id": "07",
+        "description": "Native American tribal governments (Federally recognized)"
+      },
+      {
+        "id": "22",
+        "description": "For profit organizations other than small businesses"
+      },
+      {
+        "id": "02",
+        "description": "City or township governments"
+      },
+      {
+        "id": "01",
+        "description": "County governments"
+      },
+      {
+        "id": "11",
+        "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
+      },
+      {
+        "id": "13",
+        "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+      },
+      {
+        "id": "25",
+        "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+      },
+      {
+        "id": "06",
+        "description": "Public and State controlled institutions of higher education"
+      },
+      {
+        "id": "08",
+        "description": "Public housing authorities/Indian housing authorities"
+      },
+      {
+        "id": "05",
+        "description": "Independent school districts"
+      },
+      {
+        "id": "12",
+        "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+      },
+      {
+        "id": "23",
+        "description": "Small businesses"
+      }
+    ],
+    "fundingInstruments": [
+      {
+        "id": "G",
+        "description": "Grant"
+      }
+    ],
+    "fundingActivityCategories": [
+      {
+        "id": "ED",
+        "description": "Education"
+      },
+      {
+        "id": "ENV",
+        "description": "Environment"
+      },
+      {
+        "id": "FN",
+        "description": "Food and Nutrition"
+      },
+      {
+        "id": "HL",
+        "description": "Health"
+      },
+      {
+        "id": "ISS",
+        "description": "Income Security and Social Services"
+      }
+    ],
+    "responseDateStr": "2028-01-07-00-00-00",
+    "postingDateStr": "2024-10-29-00-00-00",
+    "archiveDateStr": "2028-02-12-00-00-00",
+    "createTimeStampStr": "2025-03-31-09-46-29"
+  },
+  "agencyDetails": {
+    "code": "NIH",
+    "seed": "HHS-NIH11",
+    "agencyName": "National Institutes of Health",
+    "agencyCode": "HHS-NIH11",
+    "topAgencyCode": "HHS"
+  },
+  "topAgencyDetails": {
+    "code": "HHS",
+    "seed": "HHS",
+    "agencyName": "Department of Health and Human Services",
+    "agencyCode": "HHS",
+    "topAgencyCode": "HHS"
+  },
+  "synopsisAttachmentFolders": [
+    {
+      "id": 75220,
+      "opportunityId": 356893,
+      "folderType": "Full Announcement",
+      "folderName": "PAR-25-144",
+      "zipLobSize": 448,
+      "createdDate": "Nov 04, 2024 07:38:08 AM EST",
+      "lastUpdatedDate": "Nov 04, 2024 07:39:32 AM EST",
+      "synopsisAttachments": [
+        {
+          "id": 343853,
+          "opportunityId": 356893,
+          "mimeType": "text/html",
+          "fileName": "PAR-25-144-Full-Announcement.html",
+          "fileDescription": "PAR-25-144 Full Announcement Text",
+          "fileLobSize": 422,
+          "createdDate": "Nov 04, 2024 07:39:32 AM EST",
+          "synopsisAttFolderId": 75220
+        }
+      ]
+    }
+  ],
+  "synopsisDocumentURLs": [],
+  "synAttChangeComments": [],
+  "cfdas": [
+    {
+      "id": 424522,
+      "opportunityId": 356893,
+      "cfdaNumber": "93.113",
+      "programTitle": "Environmental Health"
+    },
+    {
+      "id": 424531,
+      "opportunityId": 356893,
+      "cfdaNumber": "93.121",
+      "programTitle": "Oral Diseases and Disorders Research"
+    },
+    {
+      "id": 424541,
+      "opportunityId": 356893,
+      "cfdaNumber": "93.172",
+      "programTitle": "Human Genome Research"
+    },
+    {
+      "id": 424521,
+      "opportunityId": 356893,
+      "cfdaNumber": "93.213",
+      "programTitle": "Research and Training in Complementary and Integrative Health"
+    },
+    {
+      "id": 424527,
+      "opportunityId": 356893,
+      "cfdaNumber": "93.233",
+      "programTitle": "National Center on Sleep Disorders Research"
+    },
+    {
+      "id": 424536,
+      "opportunityId": 356893,
+      "cfdaNumber": "93.242",
+      "programTitle": "Mental Health Research Grants"
+    },
+    {
+      "id": 424534,
+      "opportunityId": 356893,
+      "cfdaNumber": "93.273",
+      "programTitle": "Alcohol Research Programs"
+    },
+    {
+      "id": 424535,
+      "opportunityId": 356893,
+      "cfdaNumber": "93.279",
+      "programTitle": "Drug Abuse and Addiction Research Programs"
+    },
+    {
+      "id": 424524,
+      "opportunityId": 356893,
+      "cfdaNumber": "93.307",
+      "programTitle": "Minority Health and Health Disparities Research"
+    },
+    {
+      "id": 424525,
+      "opportunityId": 356893,
+      "cfdaNumber": "93.310",
+      "programTitle": "Trans-NIH Research Support"
+    },
+    {
+      "id": 424537,
+      "opportunityId": 356893,
+      "cfdaNumber": "93.361",
+      "programTitle": "Nursing Research"
+    },
+    {
+      "id": 424528,
+      "opportunityId": 356893,
+      "cfdaNumber": "93.399",
+      "programTitle": "Cancer Control"
+    },
+    {
+      "id": 424533,
+      "opportunityId": 356893,
+      "cfdaNumber": "93.837",
+      "programTitle": "Cardiovascular Diseases Research"
+    },
+    {
+      "id": 424519,
+      "opportunityId": 356893,
+      "cfdaNumber": "93.838",
+      "programTitle": "Lung Diseases Research"
+    },
+    {
+      "id": 424539,
+      "opportunityId": 356893,
+      "cfdaNumber": "93.839",
+      "programTitle": "Blood Diseases and Resources Research"
+    },
+    {
+      "id": 424523,
+      "opportunityId": 356893,
+      "cfdaNumber": "93.840",
+      "programTitle": "Translation and Implementation Science Research for Heart, Lung, Blood Diseases, and Sleep Disorders"
+    },
+    {
+      "id": 424530,
+      "opportunityId": 356893,
+      "cfdaNumber": "93.846",
+      "programTitle": "Arthritis, Musculoskeletal and Skin Diseases Research"
+    },
+    {
+      "id": 424529,
+      "opportunityId": 356893,
+      "cfdaNumber": "93.847",
+      "programTitle": "Diabetes, Digestive, and Kidney Diseases Extramural Research"
+    },
+    {
+      "id": 424526,
+      "opportunityId": 356893,
+      "cfdaNumber": "93.853",
+      "programTitle": "Extramural Research Programs in the Neurosciences and Neurological Disorders"
+    },
+    {
+      "id": 424538,
+      "opportunityId": 356893,
+      "cfdaNumber": "93.855",
+      "programTitle": "Allergy and Infectious Diseases Research"
+    },
+    {
+      "id": 424532,
+      "opportunityId": 356893,
+      "cfdaNumber": "93.865",
+      "programTitle": "Child Health and Human Development Extramural Research"
+    },
+    {
+      "id": 424520,
+      "opportunityId": 356893,
+      "cfdaNumber": "93.866",
+      "programTitle": "Aging Research"
+    },
+    {
+      "id": 424540,
+      "opportunityId": 356893,
+      "cfdaNumber": "93.867",
+      "programTitle": "Vision Research"
+    },
+    {
+      "id": 424751,
+      "opportunityId": 356893
+    }
+  ],
+  "opportunityHistoryDetails": [
+    {
+      "oppHistId": {
+        "opportunityId": 356893,
+        "revision": 0
+      },
+      "opportunityId": 356893,
+      "revision": 0,
+      "opportunityNumber": "PAR-25-144",
+      "opportunityTitle": "Dissemination and Implementation Research in Health (R01 Clinical Trial Optional)",
+      "owningAgencyCode": "HHS-NIH11",
+      "publisherUid": "85078724978857742224107944047325102090",
+      "listed": "L",
+      "opportunityCategory": {
+        "category": "D",
+        "description": "Discretionary"
+      },
+      "synopsis": {
+        "id": {
+          "opportunityId": 356893,
+          "revision": 0
+        },
+        "opportunityId": 356893,
+        "revision": 0,
+        "version": 1,
+        "agencyCode": "HHS-NIH11",
+        "agencyAddressDesc": "See Section VII. Agency Contacts within the full opportunity announcement for all other inquires.",
+        "agencyDetails": {
+          "code": "NIH",
+          "seed": "HHS-NIH11",
+          "agencyName": "National Institutes of Health",
+          "agencyCode": "HHS-NIH11",
+          "topAgencyCode": "HHS"
+        },
+        "agencyContactPhone": "301-402-2541",
+        "agencyContactName": "National Institutes of Health",
+        "agencyContactDesc": "NIH Grants Information\ngrantsinfo@nih.gov",
+        "agencyContactEmail": "grantsinfo@nih.gov",
+        "agencyContactEmailDesc": "See Section VII. Agency Contacts within the full opportunity announcement for all other inquires.",
+        "synopsisDesc": "The purpose of this Notice of Funding Opportunity (NOFO) is to support studies that will identify, develop, and/or test strategies for overcoming barriers to the adoption, adaptation, integration, sustainability, scale-up, and spread of evidence-based interventions, practices, programs, tools, treatments, guidelines, and policies (hereafter referred to as evidence-based interventions).Studies that promote equitable dissemination and implementation of evidence-based interventions among underrepresented communities are encouraged. Conversely, there is a benefit in understanding circumstances that create a need to stop or reduce (de-implement) the use of practices that are ineffective, unproven, low-value, or harmful. In addition, studies to advance dissemination and implementation research methods and measures are encouraged. Applications that focus on re-implementation of evidence-based health services that may be disrupted amidst disasters (e.g., pandemics, climate change) remain relevant.\nAll applications must be within the scope of the mission of one of the Institutes/Centers listed above.",
+        "responseDate": "Jan 07, 2028 12:00:00 AM EST",
+        "responseDateDesc": "",
+        "fundingDescLinkUrl": "http://grants.nih.gov/grants/guide/pa-files/PAR-25-144.html",
+        "fundingDescLinkDesc": "https://grants.nih.gov/grants/guide/pa-files/PAR-25-144.html",
+        "postingDate": "Oct 29, 2024 12:00:00 AM EDT",
+        "archiveDate": "Feb 12, 2028 12:00:00 AM EST",
+        "costSharing": false,
+        "awardCeiling": "none",
+        "awardFloor": "none",
+        "applicantEligibilityDesc": "Other Eligible Applicants include the following:\n Alaska Native and Native Hawaiian Serving Institutions; Asian American Native American Pacific Islander Serving Institutions (AANAPISISs); Eligible Agencies of the Federal Government; Faith-based or Community-based Organizations; Hispanic-serving Institutions; Historically Black Colleges and Universities (HBCUs); Indian/Native American Tribal Governments (Other than Federally Recognized); Non-domestic (non-U.S.) Entities (Foreign Organizations); Regional Organizations; Tribally Controlled Colleges and Universities (TCCUs) ; U.S. Territory or Possession.",
+        "createTimeStamp": "Nov 04, 2024 07:39:32 AM EST",
+        "actionType": "U",
+        "actionDate": "Mar 31, 2025 09:46:29 AM EDT",
+        "createdDate": "Oct 29, 2024 12:20:53 PM EDT",
+        "lastUpdatedDate": "Oct 29, 2024 12:20:53 PM EDT",
+        "applicantTypes": [
+          {
+            "id": "05",
+            "description": "Independent school districts"
+          },
+          {
+            "id": "12",
+            "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+          },
+          {
+            "id": "22",
+            "description": "For profit organizations other than small businesses"
+          },
+          {
+            "id": "02",
+            "description": "City or township governments"
+          },
+          {
+            "id": "04",
+            "description": "Special district governments"
+          },
+          {
+            "id": "23",
+            "description": "Small businesses"
+          },
+          {
+            "id": "01",
+            "description": "County governments"
+          },
+          {
+            "id": "00",
+            "description": "State governments"
+          },
+          {
+            "id": "07",
+            "description": "Native American tribal governments (Federally recognized)"
+          },
+          {
+            "id": "25",
+            "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+          },
+          {
+            "id": "20",
+            "description": "Private institutions of higher education"
+          },
+          {
+            "id": "06",
+            "description": "Public and State controlled institutions of higher education"
+          },
+          {
+            "id": "08",
+            "description": "Public housing authorities/Indian housing authorities"
+          },
+          {
+            "id": "11",
+            "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
+          },
+          {
+            "id": "13",
+            "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+          }
+        ],
+        "fundingInstruments": [
+          {
+            "id": "G",
+            "description": "Grant"
+          }
+        ],
+        "fundingActivityCategories": [
+          {
+            "id": "ED",
+            "description": "Education"
+          },
+          {
+            "id": "ENV",
+            "description": "Environment"
+          },
+          {
+            "id": "FN",
+            "description": "Food and Nutrition"
+          },
+          {
+            "id": "HL",
+            "description": "Health"
+          },
+          {
+            "id": "ISS",
+            "description": "Income Security and Social Services"
+          }
+        ],
+        "responseDateStr": "2028-01-07-00-00-00",
+        "postingDateStr": "2024-10-29-00-00-00",
+        "archiveDateStr": "2028-02-12-00-00-00",
+        "createTimeStampStr": "2024-11-04-07-39-32"
+      },
+      "cfdas": [
+        {
+          "id": 424522,
+          "opportunityId": 356893,
+          "revision": 0,
+          "cfdaNumber": "93.113",
+          "programTitle": "Environmental Health"
+        },
+        {
+          "id": 424531,
+          "opportunityId": 356893,
+          "revision": 0,
+          "cfdaNumber": "93.121",
+          "programTitle": "Oral Diseases and Disorders Research"
+        },
+        {
+          "id": 424541,
+          "opportunityId": 356893,
+          "revision": 0,
+          "cfdaNumber": "93.172",
+          "programTitle": "Human Genome Research"
+        },
+        {
+          "id": 424521,
+          "opportunityId": 356893,
+          "revision": 0,
+          "cfdaNumber": "93.213",
+          "programTitle": "Research and Training in Complementary and Integrative Health"
+        },
+        {
+          "id": 424527,
+          "opportunityId": 356893,
+          "revision": 0,
+          "cfdaNumber": "93.233",
+          "programTitle": "National Center on Sleep Disorders Research"
+        },
+        {
+          "id": 424536,
+          "opportunityId": 356893,
+          "revision": 0,
+          "cfdaNumber": "93.242",
+          "programTitle": "Mental Health Research Grants"
+        },
+        {
+          "id": 424534,
+          "opportunityId": 356893,
+          "revision": 0,
+          "cfdaNumber": "93.273",
+          "programTitle": "Alcohol Research Programs"
+        },
+        {
+          "id": 424535,
+          "opportunityId": 356893,
+          "revision": 0,
+          "cfdaNumber": "93.279",
+          "programTitle": "Drug Abuse and Addiction Research Programs"
+        },
+        {
+          "id": 424524,
+          "opportunityId": 356893,
+          "revision": 0,
+          "cfdaNumber": "93.307",
+          "programTitle": "Minority Health and Health Disparities Research"
+        },
+        {
+          "id": 424525,
+          "opportunityId": 356893,
+          "revision": 0,
+          "cfdaNumber": "93.310",
+          "programTitle": "Trans-NIH Research Support"
+        },
+        {
+          "id": 424537,
+          "opportunityId": 356893,
+          "revision": 0,
+          "cfdaNumber": "93.361",
+          "programTitle": "Nursing Research"
+        },
+        {
+          "id": 424528,
+          "opportunityId": 356893,
+          "revision": 0,
+          "cfdaNumber": "93.399",
+          "programTitle": "Cancer Control"
+        },
+        {
+          "id": 424533,
+          "opportunityId": 356893,
+          "revision": 0,
+          "cfdaNumber": "93.837",
+          "programTitle": "Cardiovascular Diseases Research"
+        },
+        {
+          "id": 424519,
+          "opportunityId": 356893,
+          "revision": 0,
+          "cfdaNumber": "93.838",
+          "programTitle": "Lung Diseases Research"
+        },
+        {
+          "id": 424539,
+          "opportunityId": 356893,
+          "revision": 0,
+          "cfdaNumber": "93.839",
+          "programTitle": "Blood Diseases and Resources Research"
+        },
+        {
+          "id": 424523,
+          "opportunityId": 356893,
+          "revision": 0,
+          "cfdaNumber": "93.840",
+          "programTitle": "Translation and Implementation Science Research for Heart, Lung, Blood Diseases, and Sleep Disorders"
+        },
+        {
+          "id": 424530,
+          "opportunityId": 356893,
+          "revision": 0,
+          "cfdaNumber": "93.846",
+          "programTitle": "Arthritis, Musculoskeletal and Skin Diseases Research"
+        },
+        {
+          "id": 424529,
+          "opportunityId": 356893,
+          "revision": 0,
+          "cfdaNumber": "93.847",
+          "programTitle": "Diabetes, Digestive, and Kidney Diseases Extramural Research"
+        },
+        {
+          "id": 424526,
+          "opportunityId": 356893,
+          "revision": 0,
+          "cfdaNumber": "93.853",
+          "programTitle": "Extramural Research Programs in the Neurosciences and Neurological Disorders"
+        },
+        {
+          "id": 424538,
+          "opportunityId": 356893,
+          "revision": 0,
+          "cfdaNumber": "93.855",
+          "programTitle": "Allergy and Infectious Diseases Research"
+        },
+        {
+          "id": 424532,
+          "opportunityId": 356893,
+          "revision": 0,
+          "cfdaNumber": "93.865",
+          "programTitle": "Child Health and Human Development Extramural Research"
+        },
+        {
+          "id": 424520,
+          "opportunityId": 356893,
+          "revision": 0,
+          "cfdaNumber": "93.866",
+          "programTitle": "Aging Research"
+        },
+        {
+          "id": 424540,
+          "opportunityId": 356893,
+          "revision": 0,
+          "cfdaNumber": "93.867",
+          "programTitle": "Vision Research"
+        },
+        {
+          "id": 424751,
+          "opportunityId": 356893,
+          "revision": 0
+        }
+      ],
+      "synopsisModifiedFields": [],
+      "forecastModifiedFields": []
+    }
+  ],
+  "opportunityPkgs": [
+    {
+      "id": 288435,
+      "topportunityId": 356893,
+      "familyId": 14,
+      "dialect": "XFDL2.2",
+      "opportunityNumber": "PAR-25-144",
+      "opportunityTitle": "Dissemination and Implementation Research in Health (R01 Clinical Trial Optional)",
+      "openingDate": "2025-01-05",
+      "closingDate": "2028-01-07",
+      "owningAgencyCode": "HHS-NIH11",
+      "agencyDetails": {
+        "code": "NIH",
+        "seed": "HHS-NIH11",
+        "agencyName": "National Institutes of Health",
+        "agencyCode": "HHS-NIH11",
+        "topAgencyCode": "HHS"
+      },
+      "topAgencyDetails": {
+        "code": "HHS",
+        "seed": "HHS",
+        "agencyName": "Department of Health and Human Services",
+        "agencyCode": "HHS",
+        "topAgencyCode": "HHS"
+      },
+      "contactInfo": "eRA Service Desk Monday to Friday 7 am to 8 pm ET http://grants.nih.gov/support/",
+      "gracePeriod": 35,
+      "competitionId": "FORMS-I",
+      "competitionTitle": "Use for due dates on or after January 25, 2025",
+      "electronicRequired": "Y",
+      "expectedApplicationCount": 100,
+      "expectedApplicationSize": 0,
+      "openToApplicantType": 1,
+      "listed": "L",
+      "isMultiProject": "N",
+      "extension": "pdf",
+      "mimetype": "application/pdf",
+      "lastUpdate": "Nov 04, 2024 07:38:39 AM EST",
+      "workspaceCompatibleFlag": "Y",
+      "packageId": "PKG00288435",
+      "openingDateStr": "2025-01-05-00-00-00",
+      "closingDateStr": "2028-01-07-00-00-00"
+    }
+  ],
+  "closedOpportunityPkgs": [],
+  "originalDueDate": "Jan 07, 2028 12:00:00 AM EST",
+  "originalDueDateDesc": "",
+  "synopsisModifiedFields": [
+    "revision",
+    "version",
+    "agencyContactDesc",
+    "synopsisDesc",
+    "applicantEligibilityDesc",
+    "createTimeStamp"
+  ],
+  "forecastModifiedFields": [],
+  "errorMessages": [],
+  "synPostDateInPast": true,
+  "docType": "synopsis",
+  "forecastHistCount": 0,
+  "synopsisHistCount": 0,
+  "assistCompatible": false,
+  "assistURL": "",
+  "relatedOpps": [],
+  "draftMode": "N",
+  "ost": "POSTED"
+}

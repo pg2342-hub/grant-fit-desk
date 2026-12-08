@@ -1,0 +1,4210 @@
+[
+ {
+  "id": "360753",
+  "outcome": "drop",
+  "droppedBy": "deadline",
+  "reasons": [
+   "Closes in 0 days; needs 21"
+  ],
+  "flags": [],
+  "daysToClose": 0
+ },
+ {
+  "id": "361418",
+  "outcome": "drop",
+  "droppedBy": "deadline",
+  "reasons": [
+   "Closes in 0 days; needs 21"
+  ],
+  "flags": [
+   "Requires cost sharing or match"
+  ],
+  "daysToClose": 0
+ },
+ {
+  "id": "363111",
+  "outcome": "drop",
+  "droppedBy": "deadline",
+  "reasons": [
+   "Closes in 3 days; needs 21"
+  ],
+  "flags": [
+   "Eligibility is 'Others (see text)'; confirm nonprofits qualify"
+  ],
+  "daysToClose": 3
+ },
+ {
+  "id": "359170",
+  "outcome": "drop",
+  "droppedBy": "deadline",
+  "reasons": [
+   "Closes in 6 days; needs 21"
+  ],
+  "flags": [],
+  "daysToClose": 6
+ },
+ {
+  "id": "358854",
+  "outcome": "drop",
+  "droppedBy": "deadline",
+  "reasons": [
+   "Closes in 6 days; needs 21"
+  ],
+  "flags": [],
+  "daysToClose": 6
+ },
+ {
+  "id": "359277",
+  "outcome": "drop",
+  "droppedBy": "deadline",
+  "reasons": [
+   "Closes in 6 days; needs 21"
+  ],
+  "flags": [],
+  "daysToClose": 6
+ },
+ {
+  "id": "358855",
+  "outcome": "drop",
+  "droppedBy": "deadline",
+  "reasons": [
+   "Closes in 6 days; needs 21"
+  ],
+  "flags": [],
+  "daysToClose": 6
+ },
+ {
+  "id": "364267",
+  "outcome": "drop",
+  "droppedBy": "deadline",
+  "reasons": [
+   "Closes in 6 days; needs 21"
+  ],
+  "flags": [
+   "Eligibility is 'Others (see text)'; confirm nonprofits qualify"
+  ],
+  "daysToClose": 6
+ },
+ {
+  "id": "363419",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 22
+ },
+ {
+  "id": "363420",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 22
+ },
+ {
+  "id": "364299",
+  "outcome": "drop",
+  "droppedBy": "award_size",
+  "reasons": [
+   "Smallest award $6,676,000 is above the $1,500,000 the org can manage"
+  ],
+  "flags": [],
+  "daysToClose": 22
+ },
+ {
+  "id": "364019",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 23
+ },
+ {
+  "id": "364018",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "Eligibility is 'Others (see text)'; confirm nonprofits qualify"
+  ],
+  "daysToClose": 23
+ },
+ {
+  "id": "364134",
+  "outcome": "drop",
+  "droppedBy": "award_size",
+  "reasons": [
+   "Smallest award $2,000,000 is above the $1,500,000 the org can manage"
+  ],
+  "flags": [],
+  "daysToClose": 27
+ },
+ {
+  "id": "356163",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 28
+ },
+ {
+  "id": "361994",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "Requires cost sharing or match"
+  ],
+  "daysToClose": 28
+ },
+ {
+  "id": "364143",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "Eligibility is 'Others (see text)'; confirm nonprofits qualify"
+  ],
+  "daysToClose": 29
+ },
+ {
+  "id": "357021",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 30
+ },
+ {
+  "id": "356690",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 30
+ },
+ {
+  "id": "358373",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 30
+ },
+ {
+  "id": "358375",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 30
+ },
+ {
+  "id": "357136",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 30
+ },
+ {
+  "id": "357376",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 30
+ },
+ {
+  "id": "357202",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 30
+ },
+ {
+  "id": "357524",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 30
+ },
+ {
+  "id": "357074",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 30
+ },
+ {
+  "id": "357075",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 30
+ },
+ {
+  "id": "357203",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 30
+ },
+ {
+  "id": "354081",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "Eligibility is 'Others (see text)'; confirm nonprofits qualify"
+  ],
+  "daysToClose": 30
+ },
+ {
+  "id": "357018",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 30
+ },
+ {
+  "id": "357273",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 30
+ },
+ {
+  "id": "364328",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "Eligibility is 'Others (see text)'; confirm nonprofits qualify"
+  ],
+  "daysToClose": 30
+ },
+ {
+  "id": "358959",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 31
+ },
+ {
+  "id": "358954",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 31
+ },
+ {
+  "id": "358960",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 31
+ },
+ {
+  "id": "363546",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 31
+ },
+ {
+  "id": "361164",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 34
+ },
+ {
+  "id": "360606",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 34
+ },
+ {
+  "id": "361754",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 34
+ },
+ {
+  "id": "364164",
+  "outcome": "drop",
+  "droppedBy": "eligibility",
+  "reasons": [
+   "Open only to: State governments"
+  ],
+  "flags": [],
+  "daysToClose": 34
+ },
+ {
+  "id": "363696",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed",
+   "Requires cost sharing or match"
+  ],
+  "daysToClose": 36
+ },
+ {
+  "id": "356460",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 38
+ },
+ {
+  "id": "356309",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
+   "No award ceiling listed"
+  ],
+  "daysToClose": 48
+ },
+ {
+  "id": "356310",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
+   "No award ceiling listed"
+  ],
+  "daysToClose": 48
+ },
+ {
+  "id": "361206",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "Requires cost sharing or match"
+  ],
+  "daysToClose": 48
+ },
+ {
+  "id": "352810",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 48
+ },
+ {
+  "id": "360393",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 48
+ },
+ {
+  "id": "361606",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 48
+ },
+ {
+  "id": "360366",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 49
+ },
+ {
+  "id": "360048",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 49
+ },
+ {
+  "id": "356204",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 49
+ },
+ {
+  "id": "356902",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 50
+ },
+ {
+  "id": "355987",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
+   "No award ceiling listed"
+  ],
+  "daysToClose": 50
+ },
+ {
+  "id": "359145",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 50
+ },
+ {
+  "id": "361216",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 50
+ },
+ {
+  "id": "356903",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 51
+ },
+ {
+  "id": "362946",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 52
+ },
+ {
+  "id": "362954",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 52
+ },
+ {
+  "id": "354573",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 52
+ },
+ {
+  "id": "360551",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 55
+ },
+ {
+  "id": "364333",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 56
+ },
+ {
+  "id": "357543",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 57
+ },
+ {
+  "id": "357542",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 57
+ },
+ {
+  "id": "363861",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 57
+ },
+ {
+  "id": "357137",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 62
+ },
+ {
+  "id": "360562",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 62
+ },
+ {
+  "id": "360905",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 63
+ },
+ {
+  "id": "362313",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 63
+ },
+ {
+  "id": "360436",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 64
+ },
+ {
+  "id": "360622",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 64
+ },
+ {
+  "id": "358821",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 64
+ },
+ {
+  "id": "358827",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 64
+ },
+ {
+  "id": "358826",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 64
+ },
+ {
+  "id": "356018",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 65
+ },
+ {
+  "id": "337086",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "Eligibility is 'Others (see text)'; confirm nonprofits qualify"
+  ],
+  "daysToClose": 65
+ },
+ {
+  "id": "359649",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 65
+ },
+ {
+  "id": "361832",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 65
+ },
+ {
+  "id": "361134",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
+   "No award ceiling listed"
+  ],
+  "daysToClose": 65
+ },
+ {
+  "id": "361318",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 65
+ },
+ {
+  "id": "363912",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 68
+ },
+ {
+  "id": "362952",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 72
+ },
+ {
+  "id": "361452",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 73
+ },
+ {
+  "id": "357744",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 80
+ },
+ {
+  "id": "364206",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "Requires cost sharing or match"
+  ],
+  "daysToClose": 80
+ },
+ {
+  "id": "361104",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 83
+ },
+ {
+  "id": "357606",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 86
+ },
+ {
+  "id": "351847",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 87
+ },
+ {
+  "id": "360676",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 87
+ },
+ {
+  "id": "361208",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 87
+ },
+ {
+  "id": "360623",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 87
+ },
+ {
+  "id": "360625",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 87
+ },
+ {
+  "id": "360621",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 87
+ },
+ {
+  "id": "363222",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "Eligibility is 'Others (see text)'; confirm nonprofits qualify"
+  ],
+  "daysToClose": 87
+ },
+ {
+  "id": "359659",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 88
+ },
+ {
+  "id": "355867",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 88
+ },
+ {
+  "id": "357713",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 88
+ },
+ {
+  "id": "361815",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 91
+ },
+ {
+  "id": "361816",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 91
+ },
+ {
+  "id": "361820",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 91
+ },
+ {
+  "id": "361821",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 91
+ },
+ {
+  "id": "360626",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 92
+ },
+ {
+  "id": "357800",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 98
+ },
+ {
+  "id": "359816",
+  "outcome": "drop",
+  "droppedBy": "eligibility",
+  "reasons": [
+   "Open only to: State governments"
+  ],
+  "flags": [],
+  "daysToClose": 114
+ },
+ {
+  "id": "360006",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "Eligibility is 'Others (see text)'; confirm nonprofits qualify"
+  ],
+  "daysToClose": 114
+ },
+ {
+  "id": "359757",
+  "outcome": "drop",
+  "droppedBy": "eligibility",
+  "reasons": [
+   "Open only to: Small businesses"
+  ],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 118
+ },
+ {
+  "id": "359671",
+  "outcome": "drop",
+  "droppedBy": "eligibility",
+  "reasons": [
+   "Open only to: Small businesses"
+  ],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 118
+ },
+ {
+  "id": "358552",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 122
+ },
+ {
+  "id": "364241",
+  "outcome": "drop",
+  "droppedBy": "eligibility",
+  "reasons": [
+   "Open only to: Native American tribal governments (Federally recognized); Native American tribal organizations (other than Federally recognized tribal governments)"
+  ],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 122
+ },
+ {
+  "id": "356888",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 128
+ },
+ {
+  "id": "353623",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 131
+ },
+ {
+  "id": "357121",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 133
+ },
+ {
+  "id": "353821",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 141
+ },
+ {
+  "id": "353822",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 141
+ },
+ {
+  "id": "357288",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 150
+ },
+ {
+  "id": "357377",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 150
+ },
+ {
+  "id": "357378",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 150
+ },
+ {
+  "id": "352273",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 150
+ },
+ {
+  "id": "352270",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 150
+ },
+ {
+  "id": "352635",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 150
+ },
+ {
+  "id": "352636",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 150
+ },
+ {
+  "id": "361276",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 168
+ },
+ {
+  "id": "362575",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "Eligibility is 'Others (see text)'; confirm nonprofits qualify"
+  ],
+  "daysToClose": 168
+ },
+ {
+  "id": "359655",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 169
+ },
+ {
+  "id": "359653",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 169
+ },
+ {
+  "id": "357622",
+  "outcome": "drop",
+  "droppedBy": "eligibility",
+  "reasons": [
+   "Open only to: Public and State controlled institutions of higher education"
+  ],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 171
+ },
+ {
+  "id": "361050",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 171
+ },
+ {
+  "id": "356927",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 176
+ },
+ {
+  "id": "356925",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 176
+ },
+ {
+  "id": "363875",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 184
+ },
+ {
+  "id": "358934",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 188
+ },
+ {
+  "id": "356811",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 189
+ },
+ {
+  "id": "356530",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 189
+ },
+ {
+  "id": "359274",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 191
+ },
+ {
+  "id": "362957",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 191
+ },
+ {
+  "id": "357570",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 206
+ },
+ {
+  "id": "355354",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 216
+ },
+ {
+  "id": "355399",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 216
+ },
+ {
+  "id": "355395",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 216
+ },
+ {
+  "id": "355353",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 221
+ },
+ {
+  "id": "357941",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 246
+ },
+ {
+  "id": "356610",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 253
+ },
+ {
+  "id": "357186",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 273
+ },
+ {
+  "id": "357187",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 273
+ },
+ {
+  "id": "357019",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 273
+ },
+ {
+  "id": "357572",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 273
+ },
+ {
+  "id": "356617",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 273
+ },
+ {
+  "id": "357712",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 276
+ },
+ {
+  "id": "343653",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 284
+ },
+ {
+  "id": "356517",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 291
+ },
+ {
+  "id": "356316",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 294
+ },
+ {
+  "id": "357632",
+  "outcome": "drop",
+  "droppedBy": "eligibility",
+  "reasons": [
+   "Open only to: Public and State controlled institutions of higher education"
+  ],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 294
+ },
+ {
+  "id": "357836",
+  "outcome": "drop",
+  "droppedBy": "eligibility",
+  "reasons": [
+   "Open only to: Public and State controlled institutions of higher education"
+  ],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 294
+ },
+ {
+  "id": "357838",
+  "outcome": "drop",
+  "droppedBy": "eligibility",
+  "reasons": [
+   "Open only to: Public and State controlled institutions of higher education"
+  ],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 294
+ },
+ {
+  "id": "361822",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 297
+ },
+ {
+  "id": "356205",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 300
+ },
+ {
+  "id": "357307",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 304
+ },
+ {
+  "id": "357817",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 304
+ },
+ {
+  "id": "357742",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 308
+ },
+ {
+  "id": "357259",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 310
+ },
+ {
+  "id": "358202",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 310
+ },
+ {
+  "id": "357430",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 311
+ },
+ {
+  "id": "357434",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 311
+ },
+ {
+  "id": "357421",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 311
+ },
+ {
+  "id": "357426",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 311
+ },
+ {
+  "id": "357422",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 311
+ },
+ {
+  "id": "357423",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 311
+ },
+ {
+  "id": "357427",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 311
+ },
+ {
+  "id": "357424",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 311
+ },
+ {
+  "id": "357433",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 311
+ },
+ {
+  "id": "356763",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 311
+ },
+ {
+  "id": "357979",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 312
+ },
+ {
+  "id": "358023",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 314
+ },
+ {
+  "id": "357667",
+  "outcome": "drop",
+  "droppedBy": "eligibility",
+  "reasons": [
+   "Open only to: Public and State controlled institutions of higher education"
+  ],
+  "flags": [],
+  "daysToClose": 315
+ },
+ {
+  "id": "359892",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 315
+ },
+ {
+  "id": "356953",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 316
+ },
+ {
+  "id": "356802",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 316
+ },
+ {
+  "id": "356800",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 316
+ },
+ {
+  "id": "361451",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 317
+ },
+ {
+  "id": "361431",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 318
+ },
+ {
+  "id": "356978",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 321
+ },
+ {
+  "id": "356979",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 321
+ },
+ {
+  "id": "358230",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 321
+ },
+ {
+  "id": "358229",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 321
+ },
+ {
+  "id": "359733",
+  "outcome": "drop",
+  "droppedBy": "eligibility",
+  "reasons": [
+   "Open only to: Public and State controlled institutions of higher education; Private institutions of higher education"
+  ],
+  "flags": [],
+  "daysToClose": 321
+ },
+ {
+  "id": "357573",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 323
+ },
+ {
+  "id": "359657",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 324
+ },
+ {
+  "id": "361207",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 328
+ },
+ {
+  "id": "356870",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
+   "No award ceiling listed"
+  ],
+  "daysToClose": 332
+ },
+ {
+  "id": "357529",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 332
+ },
+ {
+  "id": "358086",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 332
+ },
+ {
+  "id": "359068",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 335
+ },
+ {
+  "id": "357000",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 339
+ },
+ {
+  "id": "357476",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 339
+ },
+ {
+  "id": "357474",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 339
+ },
+ {
+  "id": "353792",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 340
+ },
+ {
+  "id": "353758",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 340
+ },
+ {
+  "id": "353756",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 340
+ },
+ {
+  "id": "353710",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 340
+ },
+ {
+  "id": "353762",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 340
+ },
+ {
+  "id": "353746",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 340
+ },
+ {
+  "id": "353763",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 340
+ },
+ {
+  "id": "353749",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 340
+ },
+ {
+  "id": "353709",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 340
+ },
+ {
+  "id": "353458",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 340
+ },
+ {
+  "id": "353461",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 340
+ },
+ {
+  "id": "353745",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 340
+ },
+ {
+  "id": "353793",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 340
+ },
+ {
+  "id": "353751",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 340
+ },
+ {
+  "id": "357730",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 342
+ },
+ {
+  "id": "357748",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 342
+ },
+ {
+  "id": "357485",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 343
+ },
+ {
+  "id": "356879",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 343
+ },
+ {
+  "id": "357487",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 343
+ },
+ {
+  "id": "357193",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 343
+ },
+ {
+  "id": "358082",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 343
+ },
+ {
+  "id": "357250",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 345
+ },
+ {
+  "id": "357544",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 360
+ },
+ {
+  "id": "357545",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 360
+ },
+ {
+  "id": "357339",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 380
+ },
+ {
+  "id": "357340",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 380
+ },
+ {
+  "id": "357330",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 380
+ },
+ {
+  "id": "357337",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 380
+ },
+ {
+  "id": "357334",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 380
+ },
+ {
+  "id": "357462",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 394
+ },
+ {
+  "id": "356815",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 394
+ },
+ {
+  "id": "357004",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 394
+ },
+ {
+  "id": "356691",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 394
+ },
+ {
+  "id": "356893",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 395
+ },
+ {
+  "id": "356920",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 395
+ },
+ {
+  "id": "356907",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 395
+ },
+ {
+  "id": "357308",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 395
+ },
+ {
+  "id": "357568",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "Eligibility is 'Others (see text)'; confirm nonprofits qualify"
+  ],
+  "daysToClose": 395
+ },
+ {
+  "id": "357112",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 395
+ },
+ {
+  "id": "357010",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 395
+ },
+ {
+  "id": "357015",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 395
+ },
+ {
+  "id": "357034",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 395
+ },
+ {
+  "id": "357138",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 395
+ },
+ {
+  "id": "357072",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 395
+ },
+ {
+  "id": "356341",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 395
+ },
+ {
+  "id": "356874",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 395
+ },
+ {
+  "id": "357341",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 395
+ },
+ {
+  "id": "357282",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
+   "No award ceiling listed"
+  ],
+  "daysToClose": 395
+ },
+ {
+  "id": "357002",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 395
+ },
+ {
+  "id": "357511",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 395
+ },
+ {
+  "id": "356924",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 395
+ },
+ {
+  "id": "357201",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 395
+ },
+ {
+  "id": "357157",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 395
+ },
+ {
+  "id": "357003",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 395
+ },
+ {
+  "id": "357458",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "Eligibility is 'Others (see text)'; confirm nonprofits qualify"
+  ],
+  "daysToClose": 395
+ },
+ {
+  "id": "357345",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 395
+ },
+ {
+  "id": "357386",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 395
+ },
+ {
+  "id": "357030",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 395
+ },
+ {
+  "id": "357342",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 395
+ },
+ {
+  "id": "357382",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 395
+ },
+ {
+  "id": "356909",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 395
+ },
+ {
+  "id": "356637",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 395
+ },
+ {
+  "id": "356342",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 395
+ },
+ {
+  "id": "357192",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 395
+ },
+ {
+  "id": "357805",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 395
+ },
+ {
+  "id": "358116",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 395
+ },
+ {
+  "id": "357963",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 395
+ },
+ {
+  "id": "357550",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 395
+ },
+ {
+  "id": "357627",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 395
+ },
+ {
+  "id": "358114",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 395
+ },
+ {
+  "id": "358118",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 395
+ },
+ {
+  "id": "357651",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 395
+ },
+ {
+  "id": "357946",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 395
+ },
+ {
+  "id": "357947",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 395
+ },
+ {
+  "id": "357962",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 395
+ },
+ {
+  "id": "357379",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 395
+ },
+ {
+  "id": "357346",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 395
+ },
+ {
+  "id": "357809",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 395
+ },
+ {
+  "id": "356236",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 395
+ },
+ {
+  "id": "357309",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 395
+ },
+ {
+  "id": "356923",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 395
+ },
+ {
+  "id": "357206",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 395
+ },
+ {
+  "id": "357812",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 395
+ },
+ {
+  "id": "357807",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 395
+ },
+ {
+  "id": "357813",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 395
+ },
+ {
+  "id": "359130",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 398
+ },
+ {
+  "id": "358411",
+  "outcome": "drop",
+  "droppedBy": "eligibility",
+  "reasons": [
+   "Open only to: City or township governments; Native American tribal governments (Federally recognized); Native American tribal organizations (other than Federally recognized tribal governments); Private institutions of higher education; State governments; Public and State controlled institutions of higher education; Special district governments; County governments"
+  ],
+  "flags": [],
+  "daysToClose": 399
+ },
+ {
+  "id": "359701",
+  "outcome": "drop",
+  "droppedBy": "award_size",
+  "reasons": [
+   "Smallest award $2,000,000 is above the $1,500,000 the org can manage"
+  ],
+  "flags": [],
+  "daysToClose": 413
+ },
+ {
+  "id": "362278",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 413
+ },
+ {
+  "id": "358823",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 416
+ },
+ {
+  "id": "334972",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "Requires cost sharing or match"
+  ],
+  "daysToClose": 419
+ },
+ {
+  "id": "334971",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "Requires cost sharing or match"
+  ],
+  "daysToClose": 419
+ },
+ {
+  "id": "360007",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "Eligibility is 'Others (see text)'; confirm nonprofits qualify"
+  ],
+  "daysToClose": 427
+ },
+ {
+  "id": "359154",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 436
+ },
+ {
+  "id": "359019",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 436
+ },
+ {
+  "id": "358967",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 449
+ },
+ {
+  "id": "362034",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 510
+ },
+ {
+  "id": "357140",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 513
+ },
+ {
+  "id": "358828",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 516
+ },
+ {
+  "id": "358831",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 516
+ },
+ {
+  "id": "358832",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 516
+ },
+ {
+  "id": "358848",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 516
+ },
+ {
+  "id": "358833",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 516
+ },
+ {
+  "id": "358830",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 516
+ },
+ {
+  "id": "357996",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 516
+ },
+ {
+  "id": "357943",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 516
+ },
+ {
+  "id": "358816",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 516
+ },
+ {
+  "id": "359942",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 517
+ },
+ {
+  "id": "355044",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "Eligibility is 'Others (see text)'; confirm nonprofits qualify"
+  ],
+  "daysToClose": 521
+ },
+ {
+  "id": "360008",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "Eligibility is 'Others (see text)'; confirm nonprofits qualify"
+  ],
+  "daysToClose": 525
+ },
+ {
+  "id": "360574",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 534
+ },
+ {
+  "id": "358935",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 535
+ },
+ {
+  "id": "359862",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 535
+ },
+ {
+  "id": "359155",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 547
+ },
+ {
+  "id": "360909",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 552
+ },
+ {
+  "id": "360654",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 555
+ },
+ {
+  "id": "360655",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 555
+ },
+ {
+  "id": "360653",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 555
+ },
+ {
+  "id": "361518",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 556
+ },
+ {
+  "id": "360398",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 563
+ },
+ {
+  "id": "360882",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 571
+ },
+ {
+  "id": "360532",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 571
+ },
+ {
+  "id": "359146",
+  "outcome": "drop",
+  "droppedBy": "eligibility",
+  "reasons": [
+   "Open only to: Native American tribal governments (Federally recognized); Native American tribal organizations (other than Federally recognized tribal governments)"
+  ],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 577
+ },
+ {
+  "id": "361187",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 577
+ },
+ {
+  "id": "359940",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 586
+ },
+ {
+  "id": "359645",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 590
+ },
+ {
+  "id": "358937",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 622
+ },
+ {
+  "id": "359696",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 622
+ },
+ {
+  "id": "358879",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 626
+ },
+ {
+  "id": "347990",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 636
+ },
+ {
+  "id": "358875",
+  "outcome": "drop",
+  "droppedBy": "eligibility",
+  "reasons": [
+   "Open only to: Public and State controlled institutions of higher education; Private institutions of higher education"
+  ],
+  "flags": [],
+  "daysToClose": 639
+ },
+ {
+  "id": "358829",
+  "outcome": "drop",
+  "droppedBy": "eligibility",
+  "reasons": [
+   "Open only to: Private institutions of higher education; Public and State controlled institutions of higher education"
+  ],
+  "flags": [],
+  "daysToClose": 639
+ },
+ {
+  "id": "357067",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 639
+ },
+ {
+  "id": "358024",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 639
+ },
+ {
+  "id": "359861",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 657
+ },
+ {
+  "id": "360918",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 657
+ },
+ {
+  "id": "359650",
+  "outcome": "drop",
+  "droppedBy": "eligibility",
+  "reasons": [
+   "Open only to: Public and State controlled institutions of higher education; Private institutions of higher education"
+  ],
+  "flags": [],
+  "daysToClose": 657
+ },
+ {
+  "id": "358991",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 657
+ },
+ {
+  "id": "359646",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 658
+ },
+ {
+  "id": "359648",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 660
+ },
+ {
+  "id": "360385",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 660
+ },
+ {
+  "id": "360947",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 664
+ },
+ {
+  "id": "358859",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 668
+ },
+ {
+  "id": "361833",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 671
+ },
+ {
+  "id": "361287",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 672
+ },
+ {
+  "id": "359676",
+  "outcome": "drop",
+  "droppedBy": "award_size",
+  "reasons": [
+   "Smallest award $2,180,000 is above the $1,500,000 the org can manage"
+  ],
+  "flags": [
+   "Eligibility is 'Others (see text)'; confirm nonprofits qualify"
+  ],
+  "daysToClose": 675
+ },
+ {
+  "id": "361205",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 675
+ },
+ {
+  "id": "359945",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 682
+ },
+ {
+  "id": "355417",
+  "outcome": "drop",
+  "droppedBy": "award_size",
+  "reasons": [
+   "Smallest award $4,500,000 is above the $1,500,000 the org can manage"
+  ],
+  "flags": [],
+  "daysToClose": 688
+ },
+ {
+  "id": "355722",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 688
+ },
+ {
+  "id": "358938",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 695
+ },
+ {
+  "id": "358851",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 695
+ },
+ {
+  "id": "358850",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 695
+ },
+ {
+  "id": "357937",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 698
+ },
+ {
+  "id": "359695",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 698
+ },
+ {
+  "id": "359675",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 700
+ },
+ {
+  "id": "358864",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 709
+ },
+ {
+  "id": "359725",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 715
+ },
+ {
+  "id": "360368",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 723
+ },
+ {
+  "id": "360364",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 780
+ },
+ {
+  "id": "360446",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 783
+ },
+ {
+  "id": "360593",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 791
+ },
+ {
+  "id": "360402",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 793
+ },
+ {
+  "id": "362672",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 794
+ },
+ {
+  "id": "362276",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 800
+ },
+ {
+  "id": "359161",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 805
+ },
+ {
+  "id": "362277",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 805
+ },
+ {
+  "id": "359152",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 814
+ },
+ {
+  "id": "359004",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 818
+ },
+ {
+  "id": "359003",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 818
+ },
+ {
+  "id": "360404",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 822
+ },
+ {
+  "id": "356197",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 825
+ },
+ {
+  "id": "360553",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 829
+ },
+ {
+  "id": "359758",
+  "outcome": "drop",
+  "droppedBy": "eligibility",
+  "reasons": [
+   "Open only to: Small businesses"
+  ],
+  "flags": [
+   "No award ceiling listed",
+   "Requires cost sharing or match"
+  ],
+  "daysToClose": 849
+ },
+ {
+  "id": "359669",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 849
+ },
+ {
+  "id": "359702",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 852
+ },
+ {
+  "id": "360554",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 861
+ },
+ {
+  "id": "361160",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 879
+ },
+ {
+  "id": "361159",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 879
+ },
+ {
+  "id": "360583",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 881
+ },
+ {
+  "id": "360581",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 881
+ },
+ {
+  "id": "359692",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 899
+ },
+ {
+  "id": "359703",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 899
+ },
+ {
+  "id": "360613",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 899
+ },
+ {
+  "id": "360869",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 899
+ },
+ {
+  "id": "359157",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 899
+ },
+ {
+  "id": "361279",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 899
+ },
+ {
+  "id": "359827",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 899
+ },
+ {
+  "id": "360611",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 900
+ },
+ {
+  "id": "360883",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 904
+ },
+ {
+  "id": "360873",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 925
+ },
+ {
+  "id": "361448",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 931
+ },
+ {
+  "id": "359091",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 940
+ },
+ {
+  "id": "360160",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 940
+ },
+ {
+  "id": "359859",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 940
+ },
+ {
+  "id": "359946",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 940
+ },
+ {
+  "id": "360543",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 940
+ },
+ {
+  "id": "362581",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 947
+ },
+ {
+  "id": "361251",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 947
+ },
+ {
+  "id": "358824",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 951
+ },
+ {
+  "id": "361204",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 951
+ },
+ {
+  "id": "362576",
+  "outcome": "drop",
+  "droppedBy": "eligibility",
+  "reasons": [
+   "Open only to: Small businesses"
+  ],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 1002
+ },
+ {
+  "id": "362577",
+  "outcome": "drop",
+  "droppedBy": "eligibility",
+  "reasons": [
+   "Open only to: Small businesses"
+  ],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 1002
+ },
+ {
+  "id": "360541",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 1022
+ },
+ {
+  "id": "361394",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 1022
+ },
+ {
+  "id": "361426",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 1022
+ },
+ {
+  "id": "361322",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 1023
+ },
+ {
+  "id": "361369",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 1028
+ },
+ {
+  "id": "361370",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 1028
+ },
+ {
+  "id": "361438",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 1038
+ },
+ {
+  "id": "359073",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 1042
+ },
+ {
+  "id": "361275",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 1063
+ },
+ {
+  "id": "360675",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 1063
+ },
+ {
+  "id": "361522",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 1065
+ },
+ {
+  "id": "362108",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 1067
+ },
+ {
+  "id": "360545",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 1074
+ },
+ {
+  "id": "359941",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 1074
+ },
+ {
+  "id": "360946",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 1074
+ },
+ {
+  "id": "360646",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 1144
+ },
+ {
+  "id": "360639",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 1183
+ },
+ {
+  "id": "362101",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [],
+  "daysToClose": 1194
+ },
+ {
+  "id": "363052",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 1269
+ },
+ {
+  "id": "350584",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
+   "No award ceiling listed"
+  ],
+  "daysToClose": 1392
+ },
+ {
+  "id": "350628",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
+   "No award ceiling listed"
+  ],
+  "daysToClose": 1392
+ },
+ {
+  "id": "350650",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
+   "No award ceiling listed"
+  ],
+  "daysToClose": 1392
+ },
+ {
+  "id": "350649",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
+   "No award ceiling listed"
+  ],
+  "daysToClose": 1392
+ },
+ {
+  "id": "350648",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
+   "No award ceiling listed"
+  ],
+  "daysToClose": 1392
+ },
+ {
+  "id": "350645",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
+   "No award ceiling listed"
+  ],
+  "daysToClose": 1392
+ },
+ {
+  "id": "350651",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
+   "No award ceiling listed"
+  ],
+  "daysToClose": 1392
+ },
+ {
+  "id": "350630",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
+   "No award ceiling listed"
+  ],
+  "daysToClose": 1392
+ },
+ {
+  "id": "350647",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
+   "No award ceiling listed"
+  ],
+  "daysToClose": 1392
+ },
+ {
+  "id": "350656",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
+   "No award ceiling listed"
+  ],
+  "daysToClose": 1392
+ },
+ {
+  "id": "350654",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
+   "No award ceiling listed"
+  ],
+  "daysToClose": 1392
+ },
+ {
+  "id": "350653",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
+   "No award ceiling listed"
+  ],
+  "daysToClose": 1392
+ },
+ {
+  "id": "350652",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
+   "No award ceiling listed"
+  ],
+  "daysToClose": 1392
+ },
+ {
+  "id": "350655",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
+   "No award ceiling listed"
+  ],
+  "daysToClose": 1392
+ },
+ {
+  "id": "350582",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
+   "No award ceiling listed"
+  ],
+  "daysToClose": 1392
+ },
+ {
+  "id": "361380",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "No award ceiling listed"
+  ],
+  "daysToClose": 1454
+ },
+ {
+  "id": "355211",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
+   "Requires cost sharing or match"
+  ],
+  "daysToClose": 26322
+ },
+ {
+  "id": "58617",
+  "outcome": "drop",
+  "droppedBy": "eligibility",
+  "reasons": [
+   "Open only to: Native American tribal governments (Federally recognized); State governments"
+  ],
+  "flags": [
+   "No close date listed (rolling or forecast)",
+   "Requires cost sharing or match"
+  ],
+  "daysToClose": null
+ },
+ {
+  "id": "364217",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
+   "No close date listed (rolling or forecast)"
+  ],
+  "daysToClose": null
+ },
+ {
+  "id": "364223",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
+   "No close date listed (rolling or forecast)"
+  ],
+  "daysToClose": null
+ },
+ {
+  "id": "364218",
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
+  "flags": [
+   "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
+   "No close date listed (rolling or forecast)"
+  ],
+  "daysToClose": null
+ }
+]
