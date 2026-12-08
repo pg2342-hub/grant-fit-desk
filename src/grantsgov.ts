@@ -99,11 +99,18 @@ function num(v: unknown): number | null {
   return Number.isFinite(n) && n > 0 ? n : null;
 }
 
-function strip(html: unknown): string {
-  return String(html ?? "")
-    .replace(/<[^>]+>/g, " ")
+export function decode(s: string): string {
+  return s
+    .replace(/&#(\d+);/g, (_, n) => (Number(n) === 8203 ? "" : String.fromCharCode(Number(n))))
+    .replace(/&ndash;|&mdash;/g, "-")
     .replace(/&nbsp;/g, " ")
-    .replace(/&amp;/g, "&")
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;|&rsquo;|&lsquo;/g, "'")
+    .replace(/&amp;/g, "&");
+}
+
+function strip(html: unknown): string {
+  return decode(String(html ?? "").replace(/<[^>]+>/g, " "))
     .replace(/\s+/g, " ")
     .trim();
 }
@@ -116,7 +123,7 @@ export function normalise(hit: OppHit, raw: any): Opportunity {
   return {
     id: String(hit.id),
     number: hit.number,
-    title: hit.title,
+    title: strip(hit.title),
     agency: hit.agency ?? syn.agencyName ?? hit.agencyCode ?? "",
     status: hit.oppStatus ?? "",
     postedDate: isoDate(syn.postingDate ?? hit.openDate),

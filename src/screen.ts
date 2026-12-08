@@ -14,7 +14,7 @@ const verdicts: Verdict[] = opps.map((o) => screen(o, profile.rules, today));
 const passed = verdicts.filter((v) => v.outcome === "pass");
 
 let remaining = opps.length;
-const steps = [{ step: "posted in the org's categories", count: remaining }];
+const steps = [{ step: "posted", count: remaining }];
 for (const rule of RULE_ORDER) {
   remaining -= verdicts.filter((v) => v.droppedBy === rule).length;
   if (rule !== "cost_share") steps.push({ step: rule, count: remaining });

@@ -72,3 +72,12 @@ test("normalise reads synopsis fields and strips HTML", () => {
   assert.equal(o.costSharing, false);
   assert.equal(o.description, "Hello world");
 });
+
+test("research, international and invitation-only programs are out of scope", () => {
+  assert.equal(screen({ ...base, title: "Dissemination Research in Health (R01 Clinical Trial Optional)" }, rules, today).droppedBy, "scope");
+  assert.equal(screen({ ...base, agency: "National Institutes of Health" }, rules, today).droppedBy, "scope");
+  assert.equal(screen({ ...base, number: "PAR-25-144" }, rules, today).droppedBy, "scope");
+  assert.equal(screen({ ...base, agency: "U.S. Mission to Morocco" }, rules, today).droppedBy, "scope");
+  assert.equal(screen({ ...base, title: "FY 2026 Invited to Apply Program" }, rules, today).droppedBy, "scope");
+  assert.equal(screen({ ...base, title: "Community Health Worker Training (CHWT)" }, rules, today).outcome, "pass");
+});
