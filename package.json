@@ -1,0 +1,15 @@
+{
+  "name": "grant-fit-desk",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Live federal grant intake for a small nonprofit: pulls Grants.gov daily, applies the org's hard eligibility rules in code, and hands the survivors to an AI workspace app for fit screening.",
+  "type": "module",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "pull": "node src/pull.ts",
+    "screen": "node src/screen.ts",
+    "push": "node src/push.ts",
+    "test": "node --test test/*.test.ts"
+  },
+  "license": "MIT"
+}

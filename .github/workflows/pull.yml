@@ -1,0 +1,38 @@
+name: Daily Grants.gov pull
+
+on:
+  schedule:
+    - cron: "17 13 * * 1-5" # 6:17 AM Arizona, weekdays
+  workflow_dispatch:
+    inputs:
+      push:
+        description: "Send new passing opportunities to the workspace webhook"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: npm test
+      - run: npm run pull
+      - run: npm run screen
+      - name: Push to the workspace app
+        if: ${{ github.event_name == 'schedule' || inputs.push }}
+        env:
+          TASKADE_WEBHOOK_URL: ${{ secrets.TASKADE_WEBHOOK_URL }}
+        run: npm run push
+      - name: Commit the pull
+        run: |
+          git config user.name "Pranav Gudise"
+          git config user.email "273664482+pg2342-hub@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "Grants.gov pull $(date -u +%F)"
+          git push

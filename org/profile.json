@@ -1,0 +1,24 @@
+{
+  "_note": "Synthetic profile of a small community health nonprofit, written for this demo. No real organization is described.",
+  "name": "Sample community health nonprofit",
+  "location": "Phoenix, Arizona (Maricopa County)",
+  "irs_status": "501(c)(3)",
+  "annual_budget_usd": 2400000,
+  "staff": 28,
+  "sam_registered": true,
+  "indirect_rate": "de minimis 15%",
+  "programs": [
+    "Community health worker outreach to uninsured and underinsured adults",
+    "Diabetes prevention and chronic disease self-management classes (English and Spanish)",
+    "Food-as-medicine pantry with produce prescriptions",
+    "Youth mental health peer support in two high schools"
+  ],
+  "rules": {
+    "eligible_applicant_codes": ["12", "25", "99"],
+    "min_days_to_prepare": 21,
+    "max_award_usd": 1500000,
+    "min_award_usd": 25000,
+    "funding_categories": ["HL", "FN", "ISS", "CD"],
+    "cost_share_ok": false
+  }
+}
