@@ -2,22 +2,26 @@
   "date": "2026-12-08",
   "steps": [
     {
-      "step": "posted in the org's categories",
+      "step": "posted",
       "count": 437
     },
     {
+      "step": "scope",
+      "count": 21
+    },
+    {
       "step": "eligibility",
-      "count": 417
+      "count": 18
     },
     {
       "step": "deadline",
-      "count": 409
+      "count": 16
     },
     {
       "step": "award_size",
-      "count": 404
+      "count": 14
     }
   ],
-  "passed": 404,
-  "flagged": 293
+  "passed": 14,
+  "flagged": 9
 }

@@ -2,8 +2,9 @@
  {
   "id": "360753",
   "outcome": "drop",
-  "droppedBy": "deadline",
+  "droppedBy": "scope",
   "reasons": [
+   "Research or research-training grant (R21); the org does not run research",
    "Closes in 0 days; needs 21"
   ],
   "flags": [],
@@ -36,8 +37,9 @@
  {
   "id": "359170",
   "outcome": "drop",
-  "droppedBy": "deadline",
+  "droppedBy": "scope",
   "reasons": [
+   "Research or research-training grant; the org does not run research",
    "Closes in 6 days; needs 21"
   ],
   "flags": [],
@@ -46,8 +48,9 @@
  {
   "id": "358854",
   "outcome": "drop",
-  "droppedBy": "deadline",
+  "droppedBy": "scope",
   "reasons": [
+   "Research or research-training grant; the org does not run research",
    "Closes in 6 days; needs 21"
   ],
   "flags": [],
@@ -56,8 +59,9 @@
  {
   "id": "359277",
   "outcome": "drop",
-  "droppedBy": "deadline",
+  "droppedBy": "scope",
   "reasons": [
+   "Research or research-training grant; the org does not run research",
    "Closes in 6 days; needs 21"
   ],
   "flags": [],
@@ -66,8 +70,9 @@
  {
   "id": "358855",
   "outcome": "drop",
-  "droppedBy": "deadline",
+  "droppedBy": "scope",
   "reasons": [
+   "Research or research-training grant (U24); the org does not run research",
    "Closes in 6 days; needs 21"
   ],
   "flags": [],
@@ -76,8 +81,9 @@
  {
   "id": "364267",
   "outcome": "drop",
-  "droppedBy": "deadline",
+  "droppedBy": "scope",
   "reasons": [
+   "Research or research-training grant; the org does not run research",
    "Closes in 6 days; needs 21"
   ],
   "flags": [
@@ -143,9 +149,11 @@
  },
  {
   "id": "356163",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U01); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 28
  },
@@ -161,9 +169,11 @@
  },
  {
   "id": "364143",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Invitation-only round"
+  ],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify"
   ],
@@ -171,9 +181,11 @@
  },
  {
   "id": "357021",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -181,9 +193,11 @@
  },
  {
   "id": "356690",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -191,9 +205,11 @@
  },
  {
   "id": "358373",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R34); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -201,9 +217,11 @@
  },
  {
   "id": "358375",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -211,9 +229,11 @@
  },
  {
   "id": "357136",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R21); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -221,9 +241,11 @@
  },
  {
   "id": "357376",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R34); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -231,9 +253,11 @@
  },
  {
   "id": "357202",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -241,9 +265,11 @@
  },
  {
   "id": "357524",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -251,9 +277,11 @@
  },
  {
   "id": "357074",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -261,17 +289,21 @@
  },
  {
   "id": "357075",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 30
  },
  {
   "id": "357203",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R21); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -279,9 +311,11 @@
  },
  {
   "id": "354081",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R15); the org does not run research"
+  ],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify"
   ],
@@ -289,25 +323,31 @@
  },
  {
   "id": "357018",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 30
  },
  {
   "id": "357273",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 30
  },
  {
   "id": "364328",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Invitation-only round"
+  ],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify"
   ],
@@ -315,25 +355,31 @@
  },
  {
   "id": "358959",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 31
  },
  {
   "id": "358954",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U24); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 31
  },
  {
   "id": "358960",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U24); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 31
  },
@@ -347,9 +393,11 @@
  },
  {
   "id": "361164",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (X01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -357,17 +405,21 @@
  },
  {
   "id": "360606",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U19); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 34
  },
  {
   "id": "361754",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 34
  },
@@ -394,17 +446,21 @@
  },
  {
   "id": "356460",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R61); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 38
  },
  {
   "id": "356309",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "No award ceiling listed"
@@ -413,9 +469,11 @@
  },
  {
   "id": "356310",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "No award ceiling listed"
@@ -434,9 +492,11 @@
  },
  {
   "id": "352810",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (T32); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -444,9 +504,11 @@
  },
  {
   "id": "360393",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U54); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -454,9 +516,11 @@
  },
  {
   "id": "361606",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U24); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -464,9 +528,11 @@
  },
  {
   "id": "360366",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -474,9 +540,11 @@
  },
  {
   "id": "360048",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -484,25 +552,31 @@
  },
  {
   "id": "356204",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 49
  },
  {
   "id": "356902",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 50
  },
  {
   "id": "355987",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R24); the org does not run research"
+  ],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "No award ceiling listed"
@@ -511,25 +585,31 @@
  },
  {
   "id": "359145",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (P30); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 50
  },
  {
   "id": "361216",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (P50); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 50
  },
  {
   "id": "356903",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R61); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -537,9 +617,11 @@
  },
  {
   "id": "362946",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -547,9 +629,11 @@
  },
  {
   "id": "362954",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U54); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -557,33 +641,41 @@
  },
  {
   "id": "354573",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 52
  },
  {
   "id": "360551",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U54); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 55
  },
  {
   "id": "364333",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "International program; the org works only in Maricopa County"
+  ],
   "flags": [],
   "daysToClose": 56
  },
  {
   "id": "357543",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R61); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -591,17 +683,21 @@
  },
  {
   "id": "357542",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R33); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 57
  },
  {
   "id": "363861",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -609,9 +705,11 @@
  },
  {
   "id": "357137",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -619,9 +717,11 @@
  },
  {
   "id": "360562",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -629,17 +729,21 @@
  },
  {
   "id": "360905",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 63
  },
  {
   "id": "362313",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -647,25 +751,31 @@
  },
  {
   "id": "360436",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (P30); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 64
  },
  {
   "id": "360622",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U24); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 64
  },
  {
   "id": "358821",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U24); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -673,9 +783,11 @@
  },
  {
   "id": "358827",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -683,9 +795,11 @@
  },
  {
   "id": "358826",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U24); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -693,9 +807,11 @@
  },
  {
   "id": "356018",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -713,17 +829,21 @@
  },
  {
   "id": "359649",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R61); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 65
  },
  {
   "id": "361832",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R61); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -731,9 +851,11 @@
  },
  {
   "id": "361134",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U24); the org does not run research"
+  ],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "No award ceiling listed"
@@ -742,41 +864,51 @@
  },
  {
   "id": "361318",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (T15); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 65
  },
  {
   "id": "363912",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "International program; the org works only in Maricopa County"
+  ],
   "flags": [],
   "daysToClose": 68
  },
  {
   "id": "362952",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U19); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 72
  },
  {
   "id": "361452",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 73
  },
  {
   "id": "357744",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -794,9 +926,11 @@
  },
  {
   "id": "361104",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (X01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -804,9 +938,11 @@
  },
  {
   "id": "357606",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -814,17 +950,21 @@
  },
  {
   "id": "351847",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 87
  },
  {
   "id": "360676",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -832,33 +972,41 @@
  },
  {
   "id": "361208",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U24); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 87
  },
  {
   "id": "360623",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U24); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 87
  },
  {
   "id": "360625",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U01); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 87
  },
  {
   "id": "360621",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U01); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 87
  },
@@ -874,17 +1022,21 @@
  },
  {
   "id": "359659",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U01); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 88
  },
  {
   "id": "355867",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -892,9 +1044,11 @@
  },
  {
   "id": "357713",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -902,9 +1056,11 @@
  },
  {
   "id": "361815",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -912,9 +1068,11 @@
  },
  {
   "id": "361816",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -922,9 +1080,11 @@
  },
  {
   "id": "361820",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -932,9 +1092,11 @@
  },
  {
   "id": "361821",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -942,17 +1104,21 @@
  },
  {
   "id": "360626",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U01); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 92
  },
  {
   "id": "357800",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R34); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -961,8 +1127,9 @@
  {
   "id": "359816",
   "outcome": "drop",
-  "droppedBy": "eligibility",
+  "droppedBy": "scope",
   "reasons": [
+   "Research or research-training grant; the org does not run research",
    "Open only to: State governments"
   ],
   "flags": [],
@@ -970,9 +1137,11 @@
  },
  {
   "id": "360006",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify"
   ],
@@ -981,8 +1150,9 @@
  {
   "id": "359757",
   "outcome": "drop",
-  "droppedBy": "eligibility",
+  "droppedBy": "scope",
   "reasons": [
+   "Research or research-training grant; the org does not run research",
    "Open only to: Small businesses"
   ],
   "flags": [
@@ -993,8 +1163,9 @@
  {
   "id": "359671",
   "outcome": "drop",
-  "droppedBy": "eligibility",
+  "droppedBy": "scope",
   "reasons": [
+   "Research or research-training grant; the org does not run research",
    "Open only to: Small businesses"
   ],
   "flags": [
@@ -1004,9 +1175,11 @@
  },
  {
   "id": "358552",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R25); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 122
  },
@@ -1015,7 +1188,7 @@
   "outcome": "drop",
   "droppedBy": "eligibility",
   "reasons": [
-   "Open only to: Native American tribal governments (Federally recognized); Native American tribal organizations (other than Federally recognized tribal governments)"
+   "Open only to: Native American tribal organizations (other than Federally recognized tribal governments); Native American tribal governments (Federally recognized)"
   ],
   "flags": [
    "No award ceiling listed"
@@ -1024,17 +1197,21 @@
  },
  {
   "id": "356888",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 128
  },
  {
   "id": "353623",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1042,9 +1219,11 @@
  },
  {
   "id": "357121",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (P30); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1052,9 +1231,11 @@
  },
  {
   "id": "353821",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R35); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1062,9 +1243,11 @@
  },
  {
   "id": "353822",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R35); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1072,9 +1255,11 @@
  },
  {
   "id": "357288",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1082,9 +1267,11 @@
  },
  {
   "id": "357377",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R21); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1092,9 +1279,11 @@
  },
  {
   "id": "357378",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1102,9 +1291,11 @@
  },
  {
   "id": "352273",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (K18); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1112,9 +1303,11 @@
  },
  {
   "id": "352270",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (K18); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1122,9 +1315,11 @@
  },
  {
   "id": "352635",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (K01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1132,9 +1327,11 @@
  },
  {
   "id": "352636",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (K01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1142,17 +1339,21 @@
  },
  {
   "id": "361276",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U24); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 168
  },
  {
   "id": "362575",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R24); the org does not run research"
+  ],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify"
   ],
@@ -1160,25 +1361,30 @@
  },
  {
   "id": "359655",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R25); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 169
  },
  {
   "id": "359653",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R25); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 169
  },
  {
   "id": "357622",
   "outcome": "drop",
-  "droppedBy": "eligibility",
+  "droppedBy": "scope",
   "reasons": [
+   "Research or research-training grant (R25); the org does not run research",
    "Open only to: Public and State controlled institutions of higher education"
   ],
   "flags": [
@@ -1188,17 +1394,21 @@
  },
  {
   "id": "361050",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U54); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 171
  },
  {
   "id": "356927",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R33); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1206,9 +1416,11 @@
  },
  {
   "id": "356925",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R61); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1216,9 +1428,11 @@
  },
  {
   "id": "363875",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1226,9 +1440,11 @@
  },
  {
   "id": "358934",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R24); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1236,9 +1452,11 @@
  },
  {
   "id": "356811",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1246,9 +1464,11 @@
  },
  {
   "id": "356530",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U24); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1256,9 +1476,11 @@
  },
  {
   "id": "359274",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R21); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1266,9 +1488,11 @@
  },
  {
   "id": "362957",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1276,9 +1500,11 @@
  },
  {
   "id": "357570",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R21); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1286,9 +1512,11 @@
  },
  {
   "id": "355354",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1296,9 +1524,11 @@
  },
  {
   "id": "355399",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (K22); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1306,9 +1536,11 @@
  },
  {
   "id": "355395",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (K22); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1316,9 +1548,11 @@
  },
  {
   "id": "355353",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1326,17 +1560,21 @@
  },
  {
   "id": "357941",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R21); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 246
  },
  {
   "id": "356610",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1344,9 +1582,11 @@
  },
  {
   "id": "357186",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1354,9 +1594,11 @@
  },
  {
   "id": "357187",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R21); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1364,9 +1606,11 @@
  },
  {
   "id": "357019",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1374,9 +1618,11 @@
  },
  {
   "id": "357572",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1384,9 +1630,11 @@
  },
  {
   "id": "356617",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1394,9 +1642,11 @@
  },
  {
   "id": "357712",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1414,9 +1664,11 @@
  },
  {
   "id": "356517",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (P41); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1424,9 +1676,11 @@
  },
  {
   "id": "356316",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1435,8 +1689,9 @@
  {
   "id": "357632",
   "outcome": "drop",
-  "droppedBy": "eligibility",
+  "droppedBy": "scope",
   "reasons": [
+   "Research or research-training grant (K12); the org does not run research",
    "Open only to: Public and State controlled institutions of higher education"
   ],
   "flags": [
@@ -1447,8 +1702,9 @@
  {
   "id": "357836",
   "outcome": "drop",
-  "droppedBy": "eligibility",
+  "droppedBy": "scope",
   "reasons": [
+   "Research or research-training grant (T32); the org does not run research",
    "Open only to: Public and State controlled institutions of higher education"
   ],
   "flags": [
@@ -1459,8 +1715,9 @@
  {
   "id": "357838",
   "outcome": "drop",
-  "droppedBy": "eligibility",
+  "droppedBy": "scope",
   "reasons": [
+   "Research or research-training grant (T32); the org does not run research",
    "Open only to: Public and State controlled institutions of higher education"
   ],
   "flags": [
@@ -1478,9 +1735,11 @@
  },
  {
   "id": "356205",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1488,9 +1747,11 @@
  },
  {
   "id": "357307",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1498,9 +1759,11 @@
  },
  {
   "id": "357817",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1508,17 +1771,21 @@
  },
  {
   "id": "357742",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 308
  },
  {
   "id": "357259",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (K99); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1526,9 +1793,11 @@
  },
  {
   "id": "358202",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (K99); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1536,9 +1805,11 @@
  },
  {
   "id": "357430",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R33); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1546,9 +1817,11 @@
  },
  {
   "id": "357434",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R61); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1556,9 +1829,11 @@
  },
  {
   "id": "357421",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1566,9 +1841,11 @@
  },
  {
   "id": "357426",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R33); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1576,9 +1853,11 @@
  },
  {
   "id": "357422",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1586,9 +1865,11 @@
  },
  {
   "id": "357423",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1596,9 +1877,11 @@
  },
  {
   "id": "357427",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R61); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1606,9 +1889,11 @@
  },
  {
   "id": "357424",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1616,9 +1901,11 @@
  },
  {
   "id": "357433",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R61); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1626,9 +1913,11 @@
  },
  {
   "id": "356763",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R21); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1636,9 +1925,11 @@
  },
  {
   "id": "357979",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R21); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1646,9 +1937,11 @@
  },
  {
   "id": "358023",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1657,8 +1950,9 @@
  {
   "id": "357667",
   "outcome": "drop",
-  "droppedBy": "eligibility",
+  "droppedBy": "scope",
   "reasons": [
+   "Research or research-training grant; the org does not run research",
    "Open only to: Public and State controlled institutions of higher education"
   ],
   "flags": [],
@@ -1666,17 +1960,21 @@
  },
  {
   "id": "359892",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U01); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 315
  },
  {
   "id": "356953",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R61); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1684,25 +1982,31 @@
  },
  {
   "id": "356802",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R61); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 316
  },
  {
   "id": "356800",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R61); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 316
  },
  {
   "id": "361451",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R61); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1710,17 +2014,21 @@
  },
  {
   "id": "361431",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R03); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 318
  },
  {
   "id": "356978",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U34); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1728,9 +2036,11 @@
  },
  {
   "id": "356979",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R34); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1738,9 +2048,11 @@
  },
  {
   "id": "358230",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U19); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1748,9 +2060,11 @@
  },
  {
   "id": "358229",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1759,8 +2073,9 @@
  {
   "id": "359733",
   "outcome": "drop",
-  "droppedBy": "eligibility",
+  "droppedBy": "scope",
   "reasons": [
+   "Research or research-training grant (R15); the org does not run research",
    "Open only to: Public and State controlled institutions of higher education; Private institutions of higher education"
   ],
   "flags": [],
@@ -1768,9 +2083,11 @@
  },
  {
   "id": "357573",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R34); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1778,9 +2095,11 @@
  },
  {
   "id": "359657",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R21); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1788,17 +2107,21 @@
  },
  {
   "id": "361207",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U24); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 328
  },
  {
   "id": "356870",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U01); the org does not run research"
+  ],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "No award ceiling listed"
@@ -1807,17 +2130,21 @@
  },
  {
   "id": "357529",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U01); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 332
  },
  {
   "id": "358086",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1825,9 +2152,11 @@
  },
  {
   "id": "359068",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1835,9 +2164,11 @@
  },
  {
   "id": "357000",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (K07); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1845,9 +2176,11 @@
  },
  {
   "id": "357476",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (K22); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1855,9 +2188,11 @@
  },
  {
   "id": "357474",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (K22); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1865,9 +2200,11 @@
  },
  {
   "id": "353792",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1875,9 +2212,11 @@
  },
  {
   "id": "353758",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1885,9 +2224,11 @@
  },
  {
   "id": "353756",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1895,9 +2236,11 @@
  },
  {
   "id": "353710",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1905,9 +2248,11 @@
  },
  {
   "id": "353762",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1915,9 +2260,11 @@
  },
  {
   "id": "353746",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1925,9 +2272,11 @@
  },
  {
   "id": "353763",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1935,9 +2284,11 @@
  },
  {
   "id": "353749",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1945,9 +2296,11 @@
  },
  {
   "id": "353709",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1955,9 +2308,11 @@
  },
  {
   "id": "353458",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1965,9 +2320,11 @@
  },
  {
   "id": "353461",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1975,9 +2332,11 @@
  },
  {
   "id": "353745",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1985,9 +2344,11 @@
  },
  {
   "id": "353793",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -1995,9 +2356,11 @@
  },
  {
   "id": "353751",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2005,17 +2368,21 @@
  },
  {
   "id": "357730",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 342
  },
  {
   "id": "357748",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2023,9 +2390,11 @@
  },
  {
   "id": "357485",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2033,25 +2402,31 @@
  },
  {
   "id": "356879",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R03); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 343
  },
  {
   "id": "357487",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R21); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 343
  },
  {
   "id": "357193",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R21); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2059,9 +2434,11 @@
  },
  {
   "id": "358082",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R21); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2069,17 +2446,21 @@
  },
  {
   "id": "357250",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 345
  },
  {
   "id": "357544",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2087,9 +2468,11 @@
  },
  {
   "id": "357545",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R21); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2097,9 +2480,11 @@
  },
  {
   "id": "357339",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R61); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2107,9 +2492,11 @@
  },
  {
   "id": "357340",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R33); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2117,17 +2504,21 @@
  },
  {
   "id": "357330",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R33); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 380
  },
  {
   "id": "357337",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R33); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2135,9 +2526,11 @@
  },
  {
   "id": "357334",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R61); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2145,17 +2538,21 @@
  },
  {
   "id": "357462",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 394
  },
  {
   "id": "356815",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2163,9 +2560,11 @@
  },
  {
   "id": "357004",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2173,9 +2572,11 @@
  },
  {
   "id": "356691",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2183,9 +2584,11 @@
  },
  {
   "id": "356893",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2193,9 +2596,11 @@
  },
  {
   "id": "356920",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R21); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2203,9 +2608,11 @@
  },
  {
   "id": "356907",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R03); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2213,9 +2620,11 @@
  },
  {
   "id": "357308",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R21); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2223,9 +2632,11 @@
  },
  {
   "id": "357568",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R15); the org does not run research"
+  ],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify"
   ],
@@ -2233,9 +2644,11 @@
  },
  {
   "id": "357112",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2243,9 +2656,11 @@
  },
  {
   "id": "357010",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2253,9 +2668,11 @@
  },
  {
   "id": "357015",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2263,9 +2680,11 @@
  },
  {
   "id": "357034",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2273,17 +2692,21 @@
  },
  {
   "id": "357138",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R21); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 395
  },
  {
   "id": "357072",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (K22); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2291,17 +2714,21 @@
  },
  {
   "id": "356341",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 395
  },
  {
   "id": "356874",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R61); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2309,9 +2736,11 @@
  },
  {
   "id": "357341",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2319,9 +2748,11 @@
  },
  {
   "id": "357282",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R15); the org does not run research"
+  ],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "No award ceiling listed"
@@ -2330,25 +2761,31 @@
  },
  {
   "id": "357002",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 395
  },
  {
   "id": "357511",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (K22); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 395
  },
  {
   "id": "356924",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2356,9 +2793,11 @@
  },
  {
   "id": "357201",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R03); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2366,25 +2805,31 @@
  },
  {
   "id": "357157",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R03); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 395
  },
  {
   "id": "357003",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 395
  },
  {
   "id": "357458",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R15); the org does not run research"
+  ],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify"
   ],
@@ -2392,17 +2837,21 @@
  },
  {
   "id": "357345",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R21); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 395
  },
  {
   "id": "357386",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R34); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2410,9 +2859,11 @@
  },
  {
   "id": "357030",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2420,9 +2871,11 @@
  },
  {
   "id": "357342",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R21); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2430,9 +2883,11 @@
  },
  {
   "id": "357382",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2440,9 +2895,11 @@
  },
  {
   "id": "356909",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2450,9 +2907,11 @@
  },
  {
   "id": "356637",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R34); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2460,9 +2919,11 @@
  },
  {
   "id": "356342",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R21); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2470,9 +2931,11 @@
  },
  {
   "id": "357192",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2480,33 +2943,41 @@
  },
  {
   "id": "357805",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 395
  },
  {
   "id": "358116",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R03); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 395
  },
  {
   "id": "357963",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 395
  },
  {
   "id": "357550",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2514,9 +2985,11 @@
  },
  {
   "id": "357627",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R21); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2524,9 +2997,11 @@
  },
  {
   "id": "358114",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (F32); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2534,17 +3009,21 @@
  },
  {
   "id": "358118",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R34); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 395
  },
  {
   "id": "357651",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R21); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2552,9 +3031,11 @@
  },
  {
   "id": "357946",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2562,25 +3043,31 @@
  },
  {
   "id": "357947",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R34); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 395
  },
  {
   "id": "357962",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 395
  },
  {
   "id": "357379",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2588,9 +3075,11 @@
  },
  {
   "id": "357346",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2598,9 +3087,11 @@
  },
  {
   "id": "357809",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2608,9 +3099,11 @@
  },
  {
   "id": "356236",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2618,9 +3111,11 @@
  },
  {
   "id": "357309",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2628,9 +3123,11 @@
  },
  {
   "id": "356923",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2638,17 +3135,21 @@
  },
  {
   "id": "357206",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R03); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 395
  },
  {
   "id": "357812",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2656,9 +3157,11 @@
  },
  {
   "id": "357807",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2666,9 +3169,11 @@
  },
  {
   "id": "357813",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2676,9 +3181,11 @@
  },
  {
   "id": "359130",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R38); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2687,9 +3194,10 @@
  {
   "id": "358411",
   "outcome": "drop",
-  "droppedBy": "eligibility",
+  "droppedBy": "scope",
   "reasons": [
-   "Open only to: City or township governments; Native American tribal governments (Federally recognized); Native American tribal organizations (other than Federally recognized tribal governments); Private institutions of higher education; State governments; Public and State controlled institutions of higher education; Special district governments; County governments"
+   "Research or research-training grant; the org does not run research",
+   "Open only to: County governments; Public and State controlled institutions of higher education; Native American tribal organizations (other than Federally recognized tribal governments); Native American tribal governments (Federally recognized); Private institutions of higher education; Special district governments; State governments; City or township governments"
   ],
   "flags": [],
   "daysToClose": 399
@@ -2697,8 +3205,9 @@
  {
   "id": "359701",
   "outcome": "drop",
-  "droppedBy": "award_size",
+  "droppedBy": "scope",
   "reasons": [
+   "Research or research-training grant; the org does not run research",
    "Smallest award $2,000,000 is above the $1,500,000 the org can manage"
   ],
   "flags": [],
@@ -2706,17 +3215,21 @@
  },
  {
   "id": "362278",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U42); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 413
  },
  {
   "id": "358823",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2724,9 +3237,11 @@
  },
  {
   "id": "334972",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (T03); the org does not run research"
+  ],
   "flags": [
    "Requires cost sharing or match"
   ],
@@ -2734,9 +3249,11 @@
  },
  {
   "id": "334971",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U01); the org does not run research"
+  ],
   "flags": [
    "Requires cost sharing or match"
   ],
@@ -2744,9 +3261,11 @@
  },
  {
   "id": "360007",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify"
   ],
@@ -2754,9 +3273,11 @@
  },
  {
   "id": "359154",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R21); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2764,9 +3285,11 @@
  },
  {
   "id": "359019",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2774,9 +3297,11 @@
  },
  {
   "id": "358967",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (X01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2792,9 +3317,11 @@
  },
  {
   "id": "357140",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2802,9 +3329,11 @@
  },
  {
   "id": "358828",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (K99); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2812,9 +3341,11 @@
  },
  {
   "id": "358831",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2822,9 +3353,11 @@
  },
  {
   "id": "358832",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2832,9 +3365,11 @@
  },
  {
   "id": "358848",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2842,9 +3377,11 @@
  },
  {
   "id": "358833",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2852,9 +3389,11 @@
  },
  {
   "id": "358830",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2862,9 +3401,11 @@
  },
  {
   "id": "357996",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2872,25 +3413,31 @@
  },
  {
   "id": "357943",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 516
  },
  {
   "id": "358816",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (P20); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 516
  },
  {
   "id": "359942",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (X01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2898,9 +3445,11 @@
  },
  {
   "id": "355044",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U18); the org does not run research"
+  ],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify"
   ],
@@ -2908,9 +3457,11 @@
  },
  {
   "id": "360008",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify"
   ],
@@ -2918,9 +3469,11 @@
  },
  {
   "id": "360574",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (P50); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2928,17 +3481,21 @@
  },
  {
   "id": "358935",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 535
  },
  {
   "id": "359862",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R35); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2946,9 +3503,11 @@
  },
  {
   "id": "359155",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R61); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2956,9 +3515,11 @@
  },
  {
   "id": "360909",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (K76); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2966,17 +3527,21 @@
  },
  {
   "id": "360654",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 555
  },
  {
   "id": "360655",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R61); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -2984,17 +3549,21 @@
  },
  {
   "id": "360653",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R21); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 555
  },
  {
   "id": "361518",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R61); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3002,33 +3571,40 @@
  },
  {
   "id": "360398",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 563
  },
  {
   "id": "360882",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (S10); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 571
  },
  {
   "id": "360532",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (S10); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 571
  },
  {
   "id": "359146",
   "outcome": "drop",
-  "droppedBy": "eligibility",
+  "droppedBy": "scope",
   "reasons": [
+   "Research or research-training grant (R34); the org does not run research",
    "Open only to: Native American tribal governments (Federally recognized); Native American tribal organizations (other than Federally recognized tribal governments)"
   ],
   "flags": [
@@ -3038,25 +3614,31 @@
  },
  {
   "id": "361187",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 577
  },
  {
   "id": "359940",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R03); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 586
  },
  {
   "id": "359645",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R21); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3064,25 +3646,31 @@
  },
  {
   "id": "358937",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 622
  },
  {
   "id": "359696",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 622
  },
  {
   "id": "358879",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3090,17 +3678,20 @@
  },
  {
   "id": "347990",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U18); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 636
  },
  {
   "id": "358875",
   "outcome": "drop",
-  "droppedBy": "eligibility",
+  "droppedBy": "scope",
   "reasons": [
+   "Research or research-training grant (R16); the org does not run research",
    "Open only to: Public and State controlled institutions of higher education; Private institutions of higher education"
   ],
   "flags": [],
@@ -3109,18 +3700,21 @@
  {
   "id": "358829",
   "outcome": "drop",
-  "droppedBy": "eligibility",
+  "droppedBy": "scope",
   "reasons": [
-   "Open only to: Private institutions of higher education; Public and State controlled institutions of higher education"
+   "Research or research-training grant (R16); the org does not run research",
+   "Open only to: Public and State controlled institutions of higher education; Private institutions of higher education"
   ],
   "flags": [],
   "daysToClose": 639
  },
  {
   "id": "357067",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R21); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3128,9 +3722,11 @@
  },
  {
   "id": "358024",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3138,9 +3734,11 @@
  },
  {
   "id": "359861",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (T34); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3148,9 +3746,11 @@
  },
  {
   "id": "360918",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (P30); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3159,8 +3759,9 @@
  {
   "id": "359650",
   "outcome": "drop",
-  "droppedBy": "eligibility",
+  "droppedBy": "scope",
   "reasons": [
+   "Research or research-training grant (P42); the org does not run research",
    "Open only to: Public and State controlled institutions of higher education; Private institutions of higher education"
   ],
   "flags": [],
@@ -3168,9 +3769,11 @@
  },
  {
   "id": "358991",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3178,9 +3781,11 @@
  },
  {
   "id": "359646",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (P40); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3188,9 +3793,11 @@
  },
  {
   "id": "359648",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R24); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3198,17 +3805,21 @@
  },
  {
   "id": "360385",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 660
  },
  {
   "id": "360947",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (P30); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3216,9 +3827,11 @@
  },
  {
   "id": "358859",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U24); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3226,9 +3839,11 @@
  },
  {
   "id": "361833",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3236,17 +3851,20 @@
  },
  {
   "id": "361287",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U01); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 672
  },
  {
   "id": "359676",
   "outcome": "drop",
-  "droppedBy": "award_size",
+  "droppedBy": "scope",
   "reasons": [
+   "Research or research-training grant (K38); the org does not run research",
    "Smallest award $2,180,000 is above the $1,500,000 the org can manage"
   ],
   "flags": [
@@ -3256,9 +3874,11 @@
  },
  {
   "id": "361205",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3266,17 +3886,20 @@
  },
  {
   "id": "359945",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R21); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 682
  },
  {
   "id": "355417",
   "outcome": "drop",
-  "droppedBy": "award_size",
+  "droppedBy": "scope",
   "reasons": [
+   "Research or research-training grant (T42); the org does not run research",
    "Smallest award $4,500,000 is above the $1,500,000 the org can manage"
   ],
   "flags": [],
@@ -3284,17 +3907,21 @@
  },
  {
   "id": "355722",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (T03); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 688
  },
  {
   "id": "358938",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3302,9 +3929,11 @@
  },
  {
   "id": "358851",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3312,9 +3941,11 @@
  },
  {
   "id": "358850",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R61); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3322,49 +3953,61 @@
  },
  {
   "id": "357937",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 698
  },
  {
   "id": "359695",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 698
  },
  {
   "id": "359675",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R03); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 700
  },
  {
   "id": "358864",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 709
  },
  {
   "id": "359725",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U01); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 715
  },
  {
   "id": "360368",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3372,17 +4015,21 @@
  },
  {
   "id": "360364",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (S10); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 780
  },
  {
   "id": "360446",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3390,9 +4037,11 @@
  },
  {
   "id": "360593",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3400,9 +4049,11 @@
  },
  {
   "id": "360402",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3410,9 +4061,11 @@
  },
  {
   "id": "362672",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R61); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3420,9 +4073,11 @@
  },
  {
   "id": "362276",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R50); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3430,9 +4085,11 @@
  },
  {
   "id": "359161",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3440,9 +4097,11 @@
  },
  {
   "id": "362277",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R50); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3450,33 +4109,41 @@
  },
  {
   "id": "359152",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (P30); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 814
  },
  {
   "id": "359004",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 818
  },
  {
   "id": "359003",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 818
  },
  {
   "id": "360404",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3484,9 +4151,11 @@
  },
  {
   "id": "356197",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (K12); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3494,9 +4163,11 @@
  },
  {
   "id": "360553",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R03); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3505,8 +4176,9 @@
  {
   "id": "359758",
   "outcome": "drop",
-  "droppedBy": "eligibility",
+  "droppedBy": "scope",
   "reasons": [
+   "Research or research-training grant; the org does not run research",
    "Open only to: Small businesses"
   ],
   "flags": [
@@ -3517,9 +4189,11 @@
  },
  {
   "id": "359669",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3527,9 +4201,11 @@
  },
  {
   "id": "359702",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3537,9 +4213,11 @@
  },
  {
   "id": "360554",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (X01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3547,9 +4225,11 @@
  },
  {
   "id": "361160",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3557,9 +4237,11 @@
  },
  {
   "id": "361159",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3567,9 +4249,11 @@
  },
  {
   "id": "360583",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (X01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3577,9 +4261,11 @@
  },
  {
   "id": "360581",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3587,9 +4273,11 @@
  },
  {
   "id": "359692",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R24); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3597,9 +4285,11 @@
  },
  {
   "id": "359703",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3607,9 +4297,11 @@
  },
  {
   "id": "360613",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (P30); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3617,9 +4309,11 @@
  },
  {
   "id": "360869",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (P30); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3627,9 +4321,11 @@
  },
  {
   "id": "359157",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R25); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3637,9 +4333,11 @@
  },
  {
   "id": "361279",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3647,17 +4345,21 @@
  },
  {
   "id": "359827",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R24); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 899
  },
  {
   "id": "360611",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (P30); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3665,9 +4367,11 @@
  },
  {
   "id": "360883",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (P30); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3675,9 +4379,11 @@
  },
  {
   "id": "360873",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R61); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3685,9 +4391,11 @@
  },
  {
   "id": "361448",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R24); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3695,9 +4403,11 @@
  },
  {
   "id": "359091",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3705,17 +4415,21 @@
  },
  {
   "id": "360160",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U01); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 940
  },
  {
   "id": "359859",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3723,25 +4437,31 @@
  },
  {
   "id": "359946",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U01); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 940
  },
  {
   "id": "360543",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 940
  },
  {
   "id": "362581",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (K32); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3749,9 +4469,11 @@
  },
  {
   "id": "361251",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3759,9 +4481,11 @@
  },
  {
   "id": "358824",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R03); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3769,17 +4493,20 @@
  },
  {
   "id": "361204",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R34); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 951
  },
  {
   "id": "362576",
   "outcome": "drop",
-  "droppedBy": "eligibility",
+  "droppedBy": "scope",
   "reasons": [
+   "Research or research-training grant; the org does not run research",
    "Open only to: Small businesses"
   ],
   "flags": [
@@ -3790,8 +4517,9 @@
  {
   "id": "362577",
   "outcome": "drop",
-  "droppedBy": "eligibility",
+  "droppedBy": "scope",
   "reasons": [
+   "Research or research-training grant; the org does not run research",
    "Open only to: Small businesses"
   ],
   "flags": [
@@ -3801,9 +4529,11 @@
  },
  {
   "id": "360541",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (P50); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3811,9 +4541,11 @@
  },
  {
   "id": "361394",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3821,17 +4553,21 @@
  },
  {
   "id": "361426",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (P30); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 1022
  },
  {
   "id": "361322",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3839,25 +4575,31 @@
  },
  {
   "id": "361369",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R61); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 1028
  },
  {
   "id": "361370",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R61); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 1028
  },
  {
   "id": "361438",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3865,9 +4607,11 @@
  },
  {
   "id": "359073",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3875,17 +4619,21 @@
  },
  {
   "id": "361275",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (U01); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 1063
  },
  {
   "id": "360675",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3893,9 +4641,11 @@
  },
  {
   "id": "361522",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3903,9 +4653,11 @@
  },
  {
   "id": "362108",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3913,9 +4665,11 @@
  },
  {
   "id": "360545",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R61); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3923,17 +4677,21 @@
  },
  {
   "id": "359941",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R33); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 1074
  },
  {
   "id": "360946",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3941,17 +4699,21 @@
  },
  {
   "id": "360646",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 1144
  },
  {
   "id": "360639",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R01); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3959,17 +4721,21 @@
  },
  {
   "id": "362101",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R34); the org does not run research"
+  ],
   "flags": [],
   "daysToClose": 1194
  },
  {
   "id": "363052",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (P30); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -3977,9 +4743,11 @@
  },
  {
   "id": "350584",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "No award ceiling listed"
@@ -3988,9 +4756,11 @@
  },
  {
   "id": "350628",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "No award ceiling listed"
@@ -3999,9 +4769,11 @@
  },
  {
   "id": "350650",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "No award ceiling listed"
@@ -4010,9 +4782,11 @@
  },
  {
   "id": "350649",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "No award ceiling listed"
@@ -4021,9 +4795,11 @@
  },
  {
   "id": "350648",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "No award ceiling listed"
@@ -4032,9 +4808,11 @@
  },
  {
   "id": "350645",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "No award ceiling listed"
@@ -4043,9 +4821,11 @@
  },
  {
   "id": "350651",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "No award ceiling listed"
@@ -4054,9 +4834,11 @@
  },
  {
   "id": "350630",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "No award ceiling listed"
@@ -4065,9 +4847,11 @@
  },
  {
   "id": "350647",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "No award ceiling listed"
@@ -4076,9 +4860,11 @@
  },
  {
   "id": "350656",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "No award ceiling listed"
@@ -4087,9 +4873,11 @@
  },
  {
   "id": "350654",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "No award ceiling listed"
@@ -4098,9 +4886,11 @@
  },
  {
   "id": "350653",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "No award ceiling listed"
@@ -4109,9 +4899,11 @@
  },
  {
   "id": "350652",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "No award ceiling listed"
@@ -4120,9 +4912,11 @@
  },
  {
   "id": "350655",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "No award ceiling listed"
@@ -4131,9 +4925,11 @@
  },
  {
   "id": "350582",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "No award ceiling listed"
@@ -4142,9 +4938,11 @@
  },
  {
   "id": "361380",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant (R18); the org does not run research"
+  ],
   "flags": [
    "No award ceiling listed"
   ],
@@ -4152,9 +4950,11 @@
  },
  {
   "id": "355211",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "International program; the org works only in Maricopa County"
+  ],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "Requires cost sharing or match"
@@ -4166,7 +4966,7 @@
   "outcome": "drop",
   "droppedBy": "eligibility",
   "reasons": [
-   "Open only to: Native American tribal governments (Federally recognized); State governments"
+   "Open only to: State governments; Native American tribal governments (Federally recognized)"
   ],
   "flags": [
    "No close date listed (rolling or forecast)",
@@ -4176,9 +4976,11 @@
  },
  {
   "id": "364217",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "No close date listed (rolling or forecast)"
@@ -4187,9 +4989,11 @@
  },
  {
   "id": "364223",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "No close date listed (rolling or forecast)"
@@ -4198,9 +5002,11 @@
  },
  {
   "id": "364218",
-  "outcome": "pass",
-  "droppedBy": null,
-  "reasons": [],
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Research or research-training grant; the org does not run research"
+  ],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "No close date listed (rolling or forecast)"
