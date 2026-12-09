@@ -29,8 +29,11 @@ const ACTIVITY_CODE = /\((?:R|U|K|F|T|P|S|X|D|G|M|UG|UH|UM|DP|OT)\d{2}\b/;
 // Programs the org does not run: research and research training, work abroad, invitation-only rounds.
 export function scopeMiss(o: Opportunity): string | null {
   const code = o.title.match(ACTIVITY_CODE);
-  if (/National Institutes of Health/i.test(o.agency) || code || /^(PA|PAR|RFA|NOT)-/.test(o.number))
+  if (/National Institutes of Health/i.test(o.agency) || code)
     return `Research or research-training grant${code ? ` (${code[0].slice(1)})` : ""}; the org does not run research`;
+  if (o.title.trim() === o.number.trim())
+    return "Placeholder notice: the title is only its number and no program is described";
+  if (/^NOT-/.test(o.number)) return "Notice about another announcement, not a funding opportunity";
   if (/^(U\.S\. Mission|U\.S\. Embassy|Embassy)|Global Health Security/i.test(o.agency))
     return "International program; the org works only in Maricopa County";
   if (/invited/i.test(o.title)) return "Invitation-only round";

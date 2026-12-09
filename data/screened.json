@@ -81,9 +81,8 @@
  {
   "id": "364267",
   "outcome": "drop",
-  "droppedBy": "scope",
+  "droppedBy": "deadline",
   "reasons": [
-   "Research or research-training grant; the org does not run research",
    "Closes in 5 days; needs 21"
   ],
   "flags": [
@@ -415,11 +414,9 @@
  },
  {
   "id": "361754",
-  "outcome": "drop",
-  "droppedBy": "scope",
-  "reasons": [
-   "Research or research-training grant; the org does not run research"
-  ],
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
   "flags": [],
   "daysToClose": 33
  },
@@ -1137,9 +1134,8 @@
  {
   "id": "359816",
   "outcome": "drop",
-  "droppedBy": "scope",
+  "droppedBy": "eligibility",
   "reasons": [
-   "Research or research-training grant; the org does not run research",
    "Open only to: State governments"
   ],
   "flags": [],
@@ -1147,11 +1143,9 @@
  },
  {
   "id": "360006",
-  "outcome": "drop",
-  "droppedBy": "scope",
-  "reasons": [
-   "Research or research-training grant; the org does not run research"
-  ],
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify"
   ],
@@ -3204,9 +3198,8 @@
  {
   "id": "358411",
   "outcome": "drop",
-  "droppedBy": "scope",
+  "droppedBy": "eligibility",
   "reasons": [
-   "Research or research-training grant; the org does not run research",
    "Open only to: County governments; Private institutions of higher education; State governments; Special district governments; City or township governments; Public and State controlled institutions of higher education; Native American tribal governments (Federally recognized); Native American tribal organizations (other than Federally recognized tribal governments)"
   ],
   "flags": [],
@@ -4756,7 +4749,7 @@
   "outcome": "drop",
   "droppedBy": "scope",
   "reasons": [
-   "Research or research-training grant; the org does not run research"
+   "Placeholder notice: the title is only its number and no program is described"
   ],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
@@ -4769,7 +4762,7 @@
   "outcome": "drop",
   "droppedBy": "scope",
   "reasons": [
-   "Research or research-training grant; the org does not run research"
+   "Placeholder notice: the title is only its number and no program is described"
   ],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
@@ -4782,7 +4775,7 @@
   "outcome": "drop",
   "droppedBy": "scope",
   "reasons": [
-   "Research or research-training grant; the org does not run research"
+   "Placeholder notice: the title is only its number and no program is described"
   ],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
@@ -4795,7 +4788,7 @@
   "outcome": "drop",
   "droppedBy": "scope",
   "reasons": [
-   "Research or research-training grant; the org does not run research"
+   "Placeholder notice: the title is only its number and no program is described"
   ],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
@@ -4808,7 +4801,7 @@
   "outcome": "drop",
   "droppedBy": "scope",
   "reasons": [
-   "Research or research-training grant; the org does not run research"
+   "Placeholder notice: the title is only its number and no program is described"
   ],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
@@ -4821,7 +4814,7 @@
   "outcome": "drop",
   "droppedBy": "scope",
   "reasons": [
-   "Research or research-training grant; the org does not run research"
+   "Placeholder notice: the title is only its number and no program is described"
   ],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
@@ -4834,7 +4827,7 @@
   "outcome": "drop",
   "droppedBy": "scope",
   "reasons": [
-   "Research or research-training grant; the org does not run research"
+   "Placeholder notice: the title is only its number and no program is described"
   ],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
@@ -4847,7 +4840,7 @@
   "outcome": "drop",
   "droppedBy": "scope",
   "reasons": [
-   "Research or research-training grant; the org does not run research"
+   "Placeholder notice: the title is only its number and no program is described"
   ],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
@@ -4860,7 +4853,7 @@
   "outcome": "drop",
   "droppedBy": "scope",
   "reasons": [
-   "Research or research-training grant; the org does not run research"
+   "Placeholder notice: the title is only its number and no program is described"
   ],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
@@ -4873,7 +4866,7 @@
   "outcome": "drop",
   "droppedBy": "scope",
   "reasons": [
-   "Research or research-training grant; the org does not run research"
+   "Placeholder notice: the title is only its number and no program is described"
   ],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
@@ -4886,7 +4879,7 @@
   "outcome": "drop",
   "droppedBy": "scope",
   "reasons": [
-   "Research or research-training grant; the org does not run research"
+   "Placeholder notice: the title is only its number and no program is described"
   ],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
@@ -4899,7 +4892,7 @@
   "outcome": "drop",
   "droppedBy": "scope",
   "reasons": [
-   "Research or research-training grant; the org does not run research"
+   "Placeholder notice: the title is only its number and no program is described"
   ],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
@@ -4912,7 +4905,7 @@
   "outcome": "drop",
   "droppedBy": "scope",
   "reasons": [
-   "Research or research-training grant; the org does not run research"
+   "Placeholder notice: the title is only its number and no program is described"
   ],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
@@ -4925,7 +4918,7 @@
   "outcome": "drop",
   "droppedBy": "scope",
   "reasons": [
-   "Research or research-training grant; the org does not run research"
+   "Placeholder notice: the title is only its number and no program is described"
   ],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
@@ -4938,7 +4931,7 @@
   "outcome": "drop",
   "droppedBy": "scope",
   "reasons": [
-   "Research or research-training grant; the org does not run research"
+   "Placeholder notice: the title is only its number and no program is described"
   ],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
@@ -4986,11 +4979,9 @@
  },
  {
   "id": "364217",
-  "outcome": "drop",
-  "droppedBy": "scope",
-  "reasons": [
-   "Research or research-training grant; the org does not run research"
-  ],
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "No close date listed (rolling or forecast)"
@@ -4999,11 +4990,9 @@
  },
  {
   "id": "364223",
-  "outcome": "drop",
-  "droppedBy": "scope",
-  "reasons": [
-   "Research or research-training grant; the org does not run research"
-  ],
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "No close date listed (rolling or forecast)"
@@ -5012,11 +5001,9 @@
  },
  {
   "id": "364218",
-  "outcome": "drop",
-  "droppedBy": "scope",
-  "reasons": [
-   "Research or research-training grant; the org does not run research"
-  ],
+  "outcome": "pass",
+  "droppedBy": null,
+  "reasons": [],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "No close date listed (rolling or forecast)"

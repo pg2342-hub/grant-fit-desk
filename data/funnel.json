@@ -7,21 +7,21 @@
     },
     {
       "step": "scope",
-      "count": 21
+      "count": 29
     },
     {
       "step": "eligibility",
-      "count": 18
+      "count": 24
     },
     {
       "step": "deadline",
-      "count": 16
+      "count": 21
     },
     {
       "step": "award_size",
-      "count": 14
+      "count": 19
     }
   ],
-  "passed": 14,
-  "flagged": 9
+  "passed": 19,
+  "flagged": 13
 }
