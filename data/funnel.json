@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "steps": [
     {
       "step": "posted",
@@ -7,15 +7,15 @@
     },
     {
       "step": "scope",
-      "count": 29
+      "count": 30
     },
     {
       "step": "eligibility",
-      "count": 24
+      "count": 25
     },
     {
       "step": "deadline",
-      "count": 21
+      "count": 20
     },
     {
       "step": "award_size",
