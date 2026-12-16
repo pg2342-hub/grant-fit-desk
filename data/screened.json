@@ -1,5 +1,18 @@
 [
  {
+  "id": "364143",
+  "outcome": "drop",
+  "droppedBy": "scope",
+  "reasons": [
+   "Invitation-only round",
+   "Closes in 1 days; needs 21"
+  ],
+  "flags": [
+   "Eligibility is 'Others (see text)'; confirm nonprofits qualify"
+  ],
+  "daysToClose": 1
+ },
+ {
   "id": "363419",
   "outcome": "drop",
   "droppedBy": "deadline",
@@ -87,18 +100,6 @@
    "Requires cost sharing or match"
   ],
   "daysToClose": 20
- },
- {
-  "id": "364143",
-  "outcome": "drop",
-  "droppedBy": "scope",
-  "reasons": [
-   "Invitation-only round"
-  ],
-  "flags": [
-   "Eligibility is 'Others (see text)'; confirm nonprofits qualify"
-  ],
-  "daysToClose": 21
  },
  {
   "id": "357021",
@@ -1253,7 +1254,7 @@
   "outcome": "drop",
   "droppedBy": "eligibility",
   "reasons": [
-   "Open only to: Native American tribal governments (Federally recognized); Native American tribal organizations (other than Federally recognized tribal governments)"
+   "Open only to: Native American tribal organizations (other than Federally recognized tribal governments); Native American tribal governments (Federally recognized)"
   ],
   "flags": [
    "No award ceiling listed"
@@ -2175,7 +2176,7 @@
   "droppedBy": "scope",
   "reasons": [
    "Research or research-training grant (R15); the org does not run research",
-   "Open only to: Public and State controlled institutions of higher education; Private institutions of higher education"
+   "Open only to: Private institutions of higher education; Public and State controlled institutions of higher education"
   ],
   "flags": [],
   "daysToClose": 313
@@ -3295,7 +3296,7 @@
   "outcome": "drop",
   "droppedBy": "eligibility",
   "reasons": [
-   "Open only to: City or township governments; State governments; Public and State controlled institutions of higher education; Native American tribal organizations (other than Federally recognized tribal governments); County governments; Special district governments; Private institutions of higher education; Native American tribal governments (Federally recognized)"
+   "Open only to: State governments; County governments; Public and State controlled institutions of higher education; Native American tribal governments (Federally recognized); Native American tribal organizations (other than Federally recognized tribal governments); City or township governments; Private institutions of higher education; Special district governments"
   ],
   "flags": [],
   "daysToClose": 391
@@ -3813,7 +3814,7 @@
   "droppedBy": "scope",
   "reasons": [
    "Research or research-training grant (R16); the org does not run research",
-   "Open only to: Public and State controlled institutions of higher education; Private institutions of higher education"
+   "Open only to: Private institutions of higher education; Public and State controlled institutions of higher education"
   ],
   "flags": [],
   "daysToClose": 631
@@ -5110,7 +5111,7 @@
   "outcome": "drop",
   "droppedBy": "eligibility",
   "reasons": [
-   "Open only to: State governments; Native American tribal governments (Federally recognized)"
+   "Open only to: Native American tribal governments (Federally recognized); State governments"
   ],
   "flags": [
    "No close date listed (rolling or forecast)",
