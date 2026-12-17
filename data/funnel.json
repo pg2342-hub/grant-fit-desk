@@ -1,27 +1,27 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "steps": [
     {
       "step": "posted",
-      "count": 450
+      "count": 455
     },
     {
       "step": "scope",
-      "count": 32
+      "count": 35
     },
     {
       "step": "eligibility",
-      "count": 27
+      "count": 30
     },
     {
       "step": "deadline",
-      "count": 20
+      "count": 23
     },
     {
       "step": "award_size",
-      "count": 20
+      "count": 22
     }
   ],
-  "passed": 20,
-  "flagged": 13
+  "passed": 22,
+  "flagged": 14
 }
