@@ -1,5 +1,5 @@
 {
-  "pulledAt": "2026-12-18T18:10:28.166Z",
+  "pulledAt": "2026-12-21T21:42:53.126Z",
   "source": "Grants.gov search2 + fetchOpportunity (public API, no key)",
   "categories": [
     "HL",
@@ -11,9 +11,9 @@
     "HL": 434,
     "FN": 44,
     "ISS": 57,
-    "CD": 10
+    "CD": 11
   },
-  "unique": 454,
-  "detailed": 454,
+  "unique": 455,
+  "detailed": 455,
   "detailFailed": []
 }
