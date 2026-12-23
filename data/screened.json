@@ -4,66 +4,66 @@
   "outcome": "drop",
   "droppedBy": "deadline",
   "reasons": [
-   "Closes in 8 days; needs 21"
+   "Closes in 7 days; needs 21"
   ],
   "flags": [],
-  "daysToClose": 8
+  "daysToClose": 7
  },
  {
   "id": "363420",
   "outcome": "drop",
   "droppedBy": "deadline",
   "reasons": [
-   "Closes in 8 days; needs 21"
+   "Closes in 7 days; needs 21"
   ],
   "flags": [],
-  "daysToClose": 8
+  "daysToClose": 7
  },
  {
   "id": "364299",
   "outcome": "drop",
   "droppedBy": "deadline",
   "reasons": [
-   "Closes in 8 days; needs 21",
+   "Closes in 7 days; needs 21",
    "Smallest award $6,676,000 is above the $1,500,000 the org can manage"
   ],
   "flags": [],
-  "daysToClose": 8
+  "daysToClose": 7
  },
  {
   "id": "364019",
   "outcome": "drop",
   "droppedBy": "deadline",
   "reasons": [
-   "Closes in 9 days; needs 21"
+   "Closes in 8 days; needs 21"
   ],
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 9
+  "daysToClose": 8
  },
  {
   "id": "364018",
   "outcome": "drop",
   "droppedBy": "deadline",
   "reasons": [
-   "Closes in 9 days; needs 21"
+   "Closes in 8 days; needs 21"
   ],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify"
   ],
-  "daysToClose": 9
+  "daysToClose": 8
  },
  {
   "id": "364134",
   "outcome": "drop",
   "droppedBy": "deadline",
   "reasons": [
-   "Closes in 13 days; needs 21",
+   "Closes in 12 days; needs 21",
    "Smallest award $2,000,000 is above the $1,500,000 the org can manage"
   ],
   "flags": [],
-  "daysToClose": 13
+  "daysToClose": 12
  },
  {
   "id": "356163",
@@ -71,22 +71,22 @@
   "droppedBy": "scope",
   "reasons": [
    "Research or research-training grant (U01); the org does not run research",
-   "Closes in 14 days; needs 21"
+   "Closes in 13 days; needs 21"
   ],
   "flags": [],
-  "daysToClose": 14
+  "daysToClose": 13
  },
  {
   "id": "361994",
   "outcome": "drop",
   "droppedBy": "deadline",
   "reasons": [
-   "Closes in 14 days; needs 21"
+   "Closes in 13 days; needs 21"
   ],
   "flags": [
    "Requires cost sharing or match"
   ],
-  "daysToClose": 14
+  "daysToClose": 13
  },
  {
   "id": "357021",
@@ -94,12 +94,12 @@
   "droppedBy": "scope",
   "reasons": [
    "Research or research-training grant (R01); the org does not run research",
-   "Closes in 16 days; needs 21"
+   "Closes in 15 days; needs 21"
   ],
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 16
+  "daysToClose": 15
  },
  {
   "id": "356690",
@@ -107,12 +107,12 @@
   "droppedBy": "scope",
   "reasons": [
    "Research or research-training grant (R01); the org does not run research",
-   "Closes in 16 days; needs 21"
+   "Closes in 15 days; needs 21"
   ],
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 16
+  "daysToClose": 15
  },
  {
   "id": "358373",
@@ -120,12 +120,12 @@
   "droppedBy": "scope",
   "reasons": [
    "Research or research-training grant (R34); the org does not run research",
-   "Closes in 16 days; needs 21"
+   "Closes in 15 days; needs 21"
   ],
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 16
+  "daysToClose": 15
  },
  {
   "id": "358375",
@@ -133,12 +133,12 @@
   "droppedBy": "scope",
   "reasons": [
    "Research or research-training grant (R01); the org does not run research",
-   "Closes in 16 days; needs 21"
+   "Closes in 15 days; needs 21"
   ],
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 16
+  "daysToClose": 15
  },
  {
   "id": "357136",
@@ -146,12 +146,12 @@
   "droppedBy": "scope",
   "reasons": [
    "Research or research-training grant (R21); the org does not run research",
-   "Closes in 16 days; needs 21"
+   "Closes in 15 days; needs 21"
   ],
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 16
+  "daysToClose": 15
  },
  {
   "id": "357376",
@@ -159,12 +159,12 @@
   "droppedBy": "scope",
   "reasons": [
    "Research or research-training grant (R34); the org does not run research",
-   "Closes in 16 days; needs 21"
+   "Closes in 15 days; needs 21"
   ],
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 16
+  "daysToClose": 15
  },
  {
   "id": "357202",
@@ -172,12 +172,12 @@
   "droppedBy": "scope",
   "reasons": [
    "Research or research-training grant (R01); the org does not run research",
-   "Closes in 16 days; needs 21"
+   "Closes in 15 days; needs 21"
   ],
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 16
+  "daysToClose": 15
  },
  {
   "id": "357524",
@@ -185,12 +185,12 @@
   "droppedBy": "scope",
   "reasons": [
    "Research or research-training grant (R01); the org does not run research",
-   "Closes in 16 days; needs 21"
+   "Closes in 15 days; needs 21"
   ],
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 16
+  "daysToClose": 15
  },
  {
   "id": "357074",
@@ -198,12 +198,12 @@
   "droppedBy": "scope",
   "reasons": [
    "Research or research-training grant (R01); the org does not run research",
-   "Closes in 16 days; needs 21"
+   "Closes in 15 days; needs 21"
   ],
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 16
+  "daysToClose": 15
  },
  {
   "id": "357075",
@@ -211,10 +211,10 @@
   "droppedBy": "scope",
   "reasons": [
    "Research or research-training grant (R01); the org does not run research",
-   "Closes in 16 days; needs 21"
+   "Closes in 15 days; needs 21"
   ],
   "flags": [],
-  "daysToClose": 16
+  "daysToClose": 15
  },
  {
   "id": "357203",
@@ -222,12 +222,12 @@
   "droppedBy": "scope",
   "reasons": [
    "Research or research-training grant (R21); the org does not run research",
-   "Closes in 16 days; needs 21"
+   "Closes in 15 days; needs 21"
   ],
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 16
+  "daysToClose": 15
  },
  {
   "id": "354081",
@@ -235,12 +235,12 @@
   "droppedBy": "scope",
   "reasons": [
    "Research or research-training grant (R15); the org does not run research",
-   "Closes in 16 days; needs 21"
+   "Closes in 15 days; needs 21"
   ],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify"
   ],
-  "daysToClose": 16
+  "daysToClose": 15
  },
  {
   "id": "357018",
@@ -248,10 +248,10 @@
   "droppedBy": "scope",
   "reasons": [
    "Research or research-training grant (R01); the org does not run research",
-   "Closes in 16 days; needs 21"
+   "Closes in 15 days; needs 21"
   ],
   "flags": [],
-  "daysToClose": 16
+  "daysToClose": 15
  },
  {
   "id": "357273",
@@ -259,10 +259,10 @@
   "droppedBy": "scope",
   "reasons": [
    "Research or research-training grant (R01); the org does not run research",
-   "Closes in 16 days; needs 21"
+   "Closes in 15 days; needs 21"
   ],
   "flags": [],
-  "daysToClose": 16
+  "daysToClose": 15
  },
  {
   "id": "364328",
@@ -270,12 +270,12 @@
   "droppedBy": "scope",
   "reasons": [
    "Invitation-only round",
-   "Closes in 16 days; needs 21"
+   "Closes in 15 days; needs 21"
   ],
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify"
   ],
-  "daysToClose": 16
+  "daysToClose": 15
  },
  {
   "id": "358959",
@@ -283,10 +283,10 @@
   "droppedBy": "scope",
   "reasons": [
    "Research or research-training grant; the org does not run research",
-   "Closes in 17 days; needs 21"
+   "Closes in 16 days; needs 21"
   ],
   "flags": [],
-  "daysToClose": 17
+  "daysToClose": 16
  },
  {
   "id": "358954",
@@ -294,10 +294,10 @@
   "droppedBy": "scope",
   "reasons": [
    "Research or research-training grant (U24); the org does not run research",
-   "Closes in 17 days; needs 21"
+   "Closes in 16 days; needs 21"
   ],
   "flags": [],
-  "daysToClose": 17
+  "daysToClose": 16
  },
  {
   "id": "358960",
@@ -305,40 +305,40 @@
   "droppedBy": "scope",
   "reasons": [
    "Research or research-training grant (U24); the org does not run research",
-   "Closes in 17 days; needs 21"
+   "Closes in 16 days; needs 21"
   ],
   "flags": [],
-  "daysToClose": 17
+  "daysToClose": 16
  },
  {
   "id": "363546",
   "outcome": "drop",
   "droppedBy": "deadline",
   "reasons": [
-   "Closes in 17 days; needs 21"
+   "Closes in 16 days; needs 21"
   ],
   "flags": [],
-  "daysToClose": 17
+  "daysToClose": 16
  },
  {
   "id": "363421",
   "outcome": "drop",
   "droppedBy": "deadline",
   "reasons": [
-   "Closes in 17 days; needs 21"
+   "Closes in 16 days; needs 21"
   ],
   "flags": [],
-  "daysToClose": 17
+  "daysToClose": 16
  },
  {
   "id": "363777",
   "outcome": "drop",
   "droppedBy": "deadline",
   "reasons": [
-   "Closes in 17 days; needs 21"
+   "Closes in 16 days; needs 21"
   ],
   "flags": [],
-  "daysToClose": 17
+  "daysToClose": 16
  },
  {
   "id": "361164",
@@ -346,22 +346,22 @@
   "droppedBy": "scope",
   "reasons": [
    "Research or research-training grant (X01); the org does not run research",
-   "Closes in 20 days; needs 21"
+   "Closes in 19 days; needs 21"
   ],
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 20
+  "daysToClose": 19
  },
  {
   "id": "361754",
   "outcome": "drop",
   "droppedBy": "deadline",
   "reasons": [
-   "Closes in 20 days; needs 21"
+   "Closes in 19 days; needs 21"
   ],
   "flags": [],
-  "daysToClose": 20
+  "daysToClose": 19
  },
  {
   "id": "360606",
@@ -369,10 +369,10 @@
   "droppedBy": "scope",
   "reasons": [
    "Research or research-training grant (U19); the org does not run research",
-   "Closes in 20 days; needs 21"
+   "Closes in 19 days; needs 21"
   ],
   "flags": [],
-  "daysToClose": 20
+  "daysToClose": 19
  },
  {
   "id": "364164",
@@ -380,10 +380,10 @@
   "droppedBy": "eligibility",
   "reasons": [
    "Open only to: State governments",
-   "Closes in 20 days; needs 21"
+   "Closes in 19 days; needs 21"
   ],
   "flags": [],
-  "daysToClose": 20
+  "daysToClose": 19
  },
  {
   "id": "363696",
@@ -394,7 +394,7 @@
    "No award ceiling listed",
    "Requires cost sharing or match"
   ],
-  "daysToClose": 22
+  "daysToClose": 21
  },
  {
   "id": "356460",
@@ -404,7 +404,7 @@
    "Research or research-training grant (R61); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 24
+  "daysToClose": 23
  },
  {
   "id": "356309",
@@ -417,7 +417,7 @@
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "No award ceiling listed"
   ],
-  "daysToClose": 34
+  "daysToClose": 33
  },
  {
   "id": "356310",
@@ -430,7 +430,7 @@
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "No award ceiling listed"
   ],
-  "daysToClose": 34
+  "daysToClose": 33
  },
  {
   "id": "361206",
@@ -440,7 +440,7 @@
   "flags": [
    "Requires cost sharing or match"
   ],
-  "daysToClose": 34
+  "daysToClose": 33
  },
  {
   "id": "352810",
@@ -452,7 +452,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 34
+  "daysToClose": 33
  },
  {
   "id": "360393",
@@ -464,7 +464,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 34
+  "daysToClose": 33
  },
  {
   "id": "361606",
@@ -476,7 +476,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 34
+  "daysToClose": 33
  },
  {
   "id": "363159",
@@ -484,7 +484,7 @@
   "droppedBy": null,
   "reasons": [],
   "flags": [],
-  "daysToClose": 34
+  "daysToClose": 33
  },
  {
   "id": "360366",
@@ -496,7 +496,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 35
+  "daysToClose": 34
  },
  {
   "id": "360048",
@@ -508,7 +508,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 35
+  "daysToClose": 34
  },
  {
   "id": "356204",
@@ -518,7 +518,7 @@
    "Research or research-training grant; the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 35
+  "daysToClose": 34
  },
  {
   "id": "363532",
@@ -526,7 +526,7 @@
   "droppedBy": null,
   "reasons": [],
   "flags": [],
-  "daysToClose": 35
+  "daysToClose": 34
  },
  {
   "id": "356902",
@@ -536,7 +536,7 @@
    "Research or research-training grant; the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 36
+  "daysToClose": 35
  },
  {
   "id": "355987",
@@ -549,7 +549,7 @@
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "No award ceiling listed"
   ],
-  "daysToClose": 36
+  "daysToClose": 35
  },
  {
   "id": "359145",
@@ -559,7 +559,7 @@
    "Research or research-training grant (P30); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 36
+  "daysToClose": 35
  },
  {
   "id": "361216",
@@ -569,7 +569,7 @@
    "Research or research-training grant (P50); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 36
+  "daysToClose": 35
  },
  {
   "id": "356903",
@@ -581,7 +581,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 37
+  "daysToClose": 36
  },
  {
   "id": "362946",
@@ -593,7 +593,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 38
+  "daysToClose": 37
  },
  {
   "id": "362954",
@@ -605,7 +605,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 38
+  "daysToClose": 37
  },
  {
   "id": "363217",
@@ -618,7 +618,7 @@
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "No award ceiling listed"
   ],
-  "daysToClose": 38
+  "daysToClose": 37
  },
  {
   "id": "354573",
@@ -628,7 +628,7 @@
    "Research or research-training grant (R01); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 38
+  "daysToClose": 37
  },
  {
   "id": "360551",
@@ -638,7 +638,7 @@
    "Research or research-training grant (U54); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 41
+  "daysToClose": 40
  },
  {
   "id": "364333",
@@ -648,7 +648,7 @@
    "International program; the org works only in Maricopa County"
   ],
   "flags": [],
-  "daysToClose": 42
+  "daysToClose": 41
  },
  {
   "id": "357543",
@@ -660,7 +660,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 43
+  "daysToClose": 42
  },
  {
   "id": "357542",
@@ -670,7 +670,7 @@
    "Research or research-training grant (R33); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 43
+  "daysToClose": 42
  },
  {
   "id": "363861",
@@ -682,7 +682,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 43
+  "daysToClose": 42
  },
  {
   "id": "357137",
@@ -694,7 +694,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 48
+  "daysToClose": 47
  },
  {
   "id": "360562",
@@ -706,7 +706,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 48
+  "daysToClose": 47
  },
  {
   "id": "363275",
@@ -718,7 +718,7 @@
    "No award ceiling listed",
    "Requires cost sharing or match"
   ],
-  "daysToClose": 48
+  "daysToClose": 47
  },
  {
   "id": "363160",
@@ -730,7 +730,7 @@
    "No award ceiling listed",
    "Requires cost sharing or match"
   ],
-  "daysToClose": 48
+  "daysToClose": 47
  },
  {
   "id": "360905",
@@ -740,7 +740,7 @@
    "Research or research-training grant (R01); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 49
+  "daysToClose": 48
  },
  {
   "id": "362313",
@@ -752,7 +752,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 49
+  "daysToClose": 48
  },
  {
   "id": "360436",
@@ -762,7 +762,7 @@
    "Research or research-training grant (P30); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 50
+  "daysToClose": 49
  },
  {
   "id": "360622",
@@ -772,7 +772,7 @@
    "Research or research-training grant (U24); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 50
+  "daysToClose": 49
  },
  {
   "id": "358821",
@@ -784,7 +784,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 50
+  "daysToClose": 49
  },
  {
   "id": "358826",
@@ -796,7 +796,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 50
+  "daysToClose": 49
  },
  {
   "id": "358827",
@@ -808,7 +808,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 50
+  "daysToClose": 49
  },
  {
   "id": "358940",
@@ -821,7 +821,7 @@
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "No award ceiling listed"
   ],
-  "daysToClose": 50
+  "daysToClose": 49
  },
  {
   "id": "358942",
@@ -833,7 +833,7 @@
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify"
   ],
-  "daysToClose": 50
+  "daysToClose": 49
  },
  {
   "id": "358941",
@@ -845,7 +845,7 @@
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify"
   ],
-  "daysToClose": 50
+  "daysToClose": 49
  },
  {
   "id": "356018",
@@ -857,7 +857,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 51
+  "daysToClose": 50
  },
  {
   "id": "337086",
@@ -867,7 +867,7 @@
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify"
   ],
-  "daysToClose": 51
+  "daysToClose": 50
  },
  {
   "id": "359649",
@@ -877,7 +877,7 @@
    "Research or research-training grant (R61); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 51
+  "daysToClose": 50
  },
  {
   "id": "361832",
@@ -889,7 +889,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 51
+  "daysToClose": 50
  },
  {
   "id": "361134",
@@ -902,7 +902,7 @@
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "No award ceiling listed"
   ],
-  "daysToClose": 51
+  "daysToClose": 50
  },
  {
   "id": "361318",
@@ -912,7 +912,7 @@
    "Research or research-training grant (T15); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 51
+  "daysToClose": 50
  },
  {
   "id": "363912",
@@ -922,7 +922,7 @@
    "International program; the org works only in Maricopa County"
   ],
   "flags": [],
-  "daysToClose": 54
+  "daysToClose": 53
  },
  {
   "id": "363533",
@@ -932,7 +932,7 @@
   "flags": [
    "Requires cost sharing or match"
   ],
-  "daysToClose": 55
+  "daysToClose": 54
  },
  {
   "id": "363523",
@@ -942,7 +942,7 @@
    "Smallest award $5,000,000 is above the $1,500,000 the org can manage"
   ],
   "flags": [],
-  "daysToClose": 56
+  "daysToClose": 55
  },
  {
   "id": "362731",
@@ -953,7 +953,7 @@
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "No award ceiling listed"
   ],
-  "daysToClose": 56
+  "daysToClose": 55
  },
  {
   "id": "364432",
@@ -963,7 +963,7 @@
    "International program; the org works only in Maricopa County"
   ],
   "flags": [],
-  "daysToClose": 56
+  "daysToClose": 55
  },
  {
   "id": "362952",
@@ -973,7 +973,7 @@
    "Research or research-training grant (U19); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 58
+  "daysToClose": 57
  },
  {
   "id": "361452",
@@ -983,7 +983,7 @@
    "Research or research-training grant; the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 59
+  "daysToClose": 58
  },
  {
   "id": "361284",
@@ -993,7 +993,7 @@
    "Research or research-training grant; the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 59
+  "daysToClose": 58
  },
  {
   "id": "361282",
@@ -1003,7 +1003,7 @@
    "Research or research-training grant (U24); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 59
+  "daysToClose": 58
  },
  {
   "id": "361281",
@@ -1013,7 +1013,7 @@
    "Research or research-training grant (U24); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 59
+  "daysToClose": 58
  },
  {
   "id": "356800",
@@ -1023,7 +1023,7 @@
    "Research or research-training grant (R61); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 59
+  "daysToClose": 58
  },
  {
   "id": "363242",
@@ -1034,7 +1034,7 @@
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "Requires cost sharing or match"
   ],
-  "daysToClose": 59
+  "daysToClose": 58
  },
  {
   "id": "357744",
@@ -1046,7 +1046,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 66
+  "daysToClose": 65
  },
  {
   "id": "364206",
@@ -1056,7 +1056,7 @@
   "flags": [
    "Requires cost sharing or match"
   ],
-  "daysToClose": 66
+  "daysToClose": 65
  },
  {
   "id": "361104",
@@ -1068,7 +1068,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 69
+  "daysToClose": 68
  },
  {
   "id": "357606",
@@ -1080,7 +1080,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 72
+  "daysToClose": 71
  },
  {
   "id": "351847",
@@ -1090,7 +1090,7 @@
    "Research or research-training grant; the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 73
+  "daysToClose": 72
  },
  {
   "id": "360676",
@@ -1102,7 +1102,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 73
+  "daysToClose": 72
  },
  {
   "id": "361208",
@@ -1112,7 +1112,7 @@
    "Research or research-training grant (U24); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 73
+  "daysToClose": 72
  },
  {
   "id": "360623",
@@ -1122,7 +1122,7 @@
    "Research or research-training grant (U24); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 73
+  "daysToClose": 72
  },
  {
   "id": "360625",
@@ -1132,7 +1132,7 @@
    "Research or research-training grant (U01); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 73
+  "daysToClose": 72
  },
  {
   "id": "360621",
@@ -1142,7 +1142,7 @@
    "Research or research-training grant (U01); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 73
+  "daysToClose": 72
  },
  {
   "id": "363222",
@@ -1152,7 +1152,7 @@
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify"
   ],
-  "daysToClose": 73
+  "daysToClose": 72
  },
  {
   "id": "359659",
@@ -1162,7 +1162,7 @@
    "Research or research-training grant (U01); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 74
+  "daysToClose": 73
  },
  {
   "id": "355867",
@@ -1174,7 +1174,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 74
+  "daysToClose": 73
  },
  {
   "id": "357713",
@@ -1186,7 +1186,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 74
+  "daysToClose": 73
  },
  {
   "id": "361831",
@@ -1196,7 +1196,7 @@
    "Research or research-training grant (U01); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 76
+  "daysToClose": 75
  },
  {
   "id": "361815",
@@ -1208,7 +1208,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 77
+  "daysToClose": 76
  },
  {
   "id": "361816",
@@ -1220,7 +1220,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 77
+  "daysToClose": 76
  },
  {
   "id": "361820",
@@ -1232,7 +1232,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 77
+  "daysToClose": 76
  },
  {
   "id": "361821",
@@ -1244,7 +1244,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 77
+  "daysToClose": 76
  },
  {
   "id": "360626",
@@ -1254,7 +1254,7 @@
    "Research or research-training grant (U01); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 78
+  "daysToClose": 77
  },
  {
   "id": "357800",
@@ -1266,7 +1266,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 84
+  "daysToClose": 83
  },
  {
   "id": "359816",
@@ -1276,7 +1276,7 @@
    "Open only to: State governments"
   ],
   "flags": [],
-  "daysToClose": 100
+  "daysToClose": 99
  },
  {
   "id": "360006",
@@ -1286,7 +1286,7 @@
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify"
   ],
-  "daysToClose": 100
+  "daysToClose": 99
  },
  {
   "id": "359757",
@@ -1299,7 +1299,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 104
+  "daysToClose": 103
  },
  {
   "id": "359671",
@@ -1312,7 +1312,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 104
+  "daysToClose": 103
  },
  {
   "id": "358552",
@@ -1322,7 +1322,7 @@
    "Research or research-training grant (R25); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 108
+  "daysToClose": 107
  },
  {
   "id": "364241",
@@ -1334,7 +1334,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 108
+  "daysToClose": 107
  },
  {
   "id": "356888",
@@ -1344,7 +1344,7 @@
    "Research or research-training grant (R01); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 114
+  "daysToClose": 113
  },
  {
   "id": "353623",
@@ -1356,7 +1356,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 117
+  "daysToClose": 116
  },
  {
   "id": "357121",
@@ -1368,7 +1368,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 119
+  "daysToClose": 118
  },
  {
   "id": "353821",
@@ -1380,7 +1380,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 127
+  "daysToClose": 126
  },
  {
   "id": "353822",
@@ -1392,7 +1392,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 127
+  "daysToClose": 126
  },
  {
   "id": "357288",
@@ -1404,7 +1404,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 136
+  "daysToClose": 135
  },
  {
   "id": "357377",
@@ -1416,7 +1416,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 136
+  "daysToClose": 135
  },
  {
   "id": "357378",
@@ -1428,7 +1428,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 136
+  "daysToClose": 135
  },
  {
   "id": "352273",
@@ -1440,7 +1440,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 136
+  "daysToClose": 135
  },
  {
   "id": "352270",
@@ -1452,7 +1452,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 136
+  "daysToClose": 135
  },
  {
   "id": "352635",
@@ -1464,7 +1464,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 136
+  "daysToClose": 135
  },
  {
   "id": "352636",
@@ -1476,7 +1476,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 136
+  "daysToClose": 135
  },
  {
   "id": "361276",
@@ -1486,7 +1486,7 @@
    "Research or research-training grant (U24); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 154
+  "daysToClose": 153
  },
  {
   "id": "362575",
@@ -1498,7 +1498,7 @@
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify"
   ],
-  "daysToClose": 154
+  "daysToClose": 153
  },
  {
   "id": "359655",
@@ -1508,7 +1508,7 @@
    "Research or research-training grant (R25); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 155
+  "daysToClose": 154
  },
  {
   "id": "359653",
@@ -1518,7 +1518,7 @@
    "Research or research-training grant (R25); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 155
+  "daysToClose": 154
  },
  {
   "id": "357622",
@@ -1531,7 +1531,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 157
+  "daysToClose": 156
  },
  {
   "id": "361050",
@@ -1541,7 +1541,7 @@
    "Research or research-training grant (U54); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 157
+  "daysToClose": 156
  },
  {
   "id": "362950",
@@ -1553,7 +1553,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 157
+  "daysToClose": 156
  },
  {
   "id": "363826",
@@ -1564,7 +1564,7 @@
    "Open only to: Public and State controlled institutions of higher education; Private institutions of higher education"
   ],
   "flags": [],
-  "daysToClose": 157
+  "daysToClose": 156
  },
  {
   "id": "360582",
@@ -1576,7 +1576,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 161
+  "daysToClose": 160
  },
  {
   "id": "360645",
@@ -1586,7 +1586,7 @@
    "Research or research-training grant (U24); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 161
+  "daysToClose": 160
  },
  {
   "id": "356927",
@@ -1598,7 +1598,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 162
+  "daysToClose": 161
  },
  {
   "id": "356925",
@@ -1610,7 +1610,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 162
+  "daysToClose": 161
  },
  {
   "id": "363875",
@@ -1622,7 +1622,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 170
+  "daysToClose": 169
  },
  {
   "id": "358934",
@@ -1634,7 +1634,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 174
+  "daysToClose": 173
  },
  {
   "id": "356811",
@@ -1646,7 +1646,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 175
+  "daysToClose": 174
  },
  {
   "id": "356530",
@@ -1658,7 +1658,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 175
+  "daysToClose": 174
  },
  {
   "id": "359274",
@@ -1670,7 +1670,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 177
+  "daysToClose": 176
  },
  {
   "id": "362957",
@@ -1682,7 +1682,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 177
+  "daysToClose": 176
  },
  {
   "id": "357570",
@@ -1694,7 +1694,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 192
+  "daysToClose": 191
  },
  {
   "id": "355354",
@@ -1706,7 +1706,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 202
+  "daysToClose": 201
  },
  {
   "id": "355399",
@@ -1718,7 +1718,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 202
+  "daysToClose": 201
  },
  {
   "id": "355395",
@@ -1730,7 +1730,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 202
+  "daysToClose": 201
  },
  {
   "id": "355353",
@@ -1742,7 +1742,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 207
+  "daysToClose": 206
  },
  {
   "id": "357941",
@@ -1752,7 +1752,7 @@
    "Research or research-training grant (R21); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 232
+  "daysToClose": 231
  },
  {
   "id": "356610",
@@ -1764,7 +1764,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 239
+  "daysToClose": 238
  },
  {
   "id": "357186",
@@ -1776,7 +1776,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 259
+  "daysToClose": 258
  },
  {
   "id": "357187",
@@ -1788,7 +1788,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 259
+  "daysToClose": 258
  },
  {
   "id": "357019",
@@ -1800,7 +1800,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 259
+  "daysToClose": 258
  },
  {
   "id": "357572",
@@ -1812,7 +1812,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 259
+  "daysToClose": 258
  },
  {
   "id": "356617",
@@ -1824,7 +1824,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 259
+  "daysToClose": 258
  },
  {
   "id": "357712",
@@ -1836,7 +1836,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 262
+  "daysToClose": 261
  },
  {
   "id": "343653",
@@ -1846,7 +1846,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 270
+  "daysToClose": 269
  },
  {
   "id": "356517",
@@ -1858,7 +1858,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 277
+  "daysToClose": 276
  },
  {
   "id": "356316",
@@ -1870,7 +1870,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 280
+  "daysToClose": 279
  },
  {
   "id": "357632",
@@ -1883,7 +1883,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 280
+  "daysToClose": 279
  },
  {
   "id": "357836",
@@ -1896,7 +1896,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 280
+  "daysToClose": 279
  },
  {
   "id": "357838",
@@ -1909,7 +1909,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 280
+  "daysToClose": 279
  },
  {
   "id": "361822",
@@ -1917,7 +1917,7 @@
   "droppedBy": null,
   "reasons": [],
   "flags": [],
-  "daysToClose": 283
+  "daysToClose": 282
  },
  {
   "id": "356205",
@@ -1929,7 +1929,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 286
+  "daysToClose": 285
  },
  {
   "id": "357307",
@@ -1941,7 +1941,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 290
+  "daysToClose": 289
  },
  {
   "id": "357817",
@@ -1953,7 +1953,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 290
+  "daysToClose": 289
  },
  {
   "id": "357742",
@@ -1963,7 +1963,7 @@
    "Research or research-training grant (R01); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 294
+  "daysToClose": 293
  },
  {
   "id": "357259",
@@ -1975,7 +1975,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 296
+  "daysToClose": 295
  },
  {
   "id": "358202",
@@ -1987,7 +1987,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 296
+  "daysToClose": 295
  },
  {
   "id": "357430",
@@ -1999,7 +1999,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 297
+  "daysToClose": 296
  },
  {
   "id": "357434",
@@ -2011,7 +2011,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 297
+  "daysToClose": 296
  },
  {
   "id": "357421",
@@ -2023,7 +2023,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 297
+  "daysToClose": 296
  },
  {
   "id": "357426",
@@ -2035,7 +2035,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 297
+  "daysToClose": 296
  },
  {
   "id": "357422",
@@ -2047,7 +2047,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 297
+  "daysToClose": 296
  },
  {
   "id": "357423",
@@ -2059,7 +2059,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 297
+  "daysToClose": 296
  },
  {
   "id": "357427",
@@ -2071,7 +2071,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 297
+  "daysToClose": 296
  },
  {
   "id": "357424",
@@ -2083,7 +2083,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 297
+  "daysToClose": 296
  },
  {
   "id": "357433",
@@ -2095,7 +2095,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 297
+  "daysToClose": 296
  },
  {
   "id": "356763",
@@ -2107,7 +2107,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 297
+  "daysToClose": 296
  },
  {
   "id": "357979",
@@ -2119,7 +2119,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 298
+  "daysToClose": 297
  },
  {
   "id": "358023",
@@ -2131,7 +2131,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 300
+  "daysToClose": 299
  },
  {
   "id": "357667",
@@ -2142,7 +2142,7 @@
    "Open only to: Public and State controlled institutions of higher education"
   ],
   "flags": [],
-  "daysToClose": 301
+  "daysToClose": 300
  },
  {
   "id": "359892",
@@ -2152,7 +2152,7 @@
    "Research or research-training grant (U01); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 301
+  "daysToClose": 300
  },
  {
   "id": "356802",
@@ -2162,7 +2162,7 @@
    "Research or research-training grant (R61); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 302
+  "daysToClose": 301
  },
  {
   "id": "361451",
@@ -2174,7 +2174,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 303
+  "daysToClose": 302
  },
  {
   "id": "361431",
@@ -2184,7 +2184,7 @@
    "Research or research-training grant (R03); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 304
+  "daysToClose": 303
  },
  {
   "id": "356978",
@@ -2196,7 +2196,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 307
+  "daysToClose": 306
  },
  {
   "id": "356979",
@@ -2208,7 +2208,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 307
+  "daysToClose": 306
  },
  {
   "id": "358230",
@@ -2220,7 +2220,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 307
+  "daysToClose": 306
  },
  {
   "id": "358229",
@@ -2232,7 +2232,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 307
+  "daysToClose": 306
  },
  {
   "id": "359733",
@@ -2240,10 +2240,10 @@
   "droppedBy": "scope",
   "reasons": [
    "Research or research-training grant (R15); the org does not run research",
-   "Open only to: Public and State controlled institutions of higher education; Private institutions of higher education"
+   "Open only to: Private institutions of higher education; Public and State controlled institutions of higher education"
   ],
   "flags": [],
-  "daysToClose": 307
+  "daysToClose": 306
  },
  {
   "id": "357573",
@@ -2255,7 +2255,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 309
+  "daysToClose": 308
  },
  {
   "id": "359657",
@@ -2267,7 +2267,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 310
+  "daysToClose": 309
  },
  {
   "id": "361207",
@@ -2277,7 +2277,7 @@
    "Research or research-training grant (U24); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 314
+  "daysToClose": 313
  },
  {
   "id": "356870",
@@ -2290,7 +2290,7 @@
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "No award ceiling listed"
   ],
-  "daysToClose": 318
+  "daysToClose": 317
  },
  {
   "id": "357529",
@@ -2300,7 +2300,7 @@
    "Research or research-training grant (U01); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 318
+  "daysToClose": 317
  },
  {
   "id": "358086",
@@ -2312,7 +2312,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 318
+  "daysToClose": 317
  },
  {
   "id": "359068",
@@ -2324,7 +2324,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 321
+  "daysToClose": 320
  },
  {
   "id": "357000",
@@ -2336,7 +2336,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 325
+  "daysToClose": 324
  },
  {
   "id": "357476",
@@ -2348,7 +2348,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 325
+  "daysToClose": 324
  },
  {
   "id": "357474",
@@ -2360,7 +2360,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 325
+  "daysToClose": 324
  },
  {
   "id": "353792",
@@ -2372,7 +2372,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 326
+  "daysToClose": 325
  },
  {
   "id": "353758",
@@ -2384,7 +2384,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 326
+  "daysToClose": 325
  },
  {
   "id": "353756",
@@ -2396,7 +2396,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 326
+  "daysToClose": 325
  },
  {
   "id": "353710",
@@ -2408,7 +2408,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 326
+  "daysToClose": 325
  },
  {
   "id": "353762",
@@ -2420,7 +2420,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 326
+  "daysToClose": 325
  },
  {
   "id": "353746",
@@ -2432,7 +2432,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 326
+  "daysToClose": 325
  },
  {
   "id": "353763",
@@ -2444,7 +2444,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 326
+  "daysToClose": 325
  },
  {
   "id": "353749",
@@ -2456,7 +2456,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 326
+  "daysToClose": 325
  },
  {
   "id": "353709",
@@ -2468,7 +2468,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 326
+  "daysToClose": 325
  },
  {
   "id": "353458",
@@ -2480,7 +2480,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 326
+  "daysToClose": 325
  },
  {
   "id": "353461",
@@ -2492,7 +2492,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 326
+  "daysToClose": 325
  },
  {
   "id": "353745",
@@ -2504,7 +2504,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 326
+  "daysToClose": 325
  },
  {
   "id": "353793",
@@ -2516,7 +2516,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 326
+  "daysToClose": 325
  },
  {
   "id": "353751",
@@ -2528,7 +2528,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 326
+  "daysToClose": 325
  },
  {
   "id": "357730",
@@ -2538,7 +2538,7 @@
    "Research or research-training grant; the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 328
+  "daysToClose": 327
  },
  {
   "id": "357748",
@@ -2550,7 +2550,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 328
+  "daysToClose": 327
  },
  {
   "id": "357485",
@@ -2562,7 +2562,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 329
+  "daysToClose": 328
  },
  {
   "id": "356879",
@@ -2572,7 +2572,7 @@
    "Research or research-training grant (R03); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 329
+  "daysToClose": 328
  },
  {
   "id": "357487",
@@ -2582,7 +2582,7 @@
    "Research or research-training grant (R21); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 329
+  "daysToClose": 328
  },
  {
   "id": "357193",
@@ -2594,7 +2594,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 329
+  "daysToClose": 328
  },
  {
   "id": "358082",
@@ -2606,7 +2606,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 329
+  "daysToClose": 328
  },
  {
   "id": "357250",
@@ -2616,7 +2616,7 @@
    "Research or research-training grant (R01); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 331
+  "daysToClose": 330
  },
  {
   "id": "357544",
@@ -2628,7 +2628,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 346
+  "daysToClose": 345
  },
  {
   "id": "357545",
@@ -2640,7 +2640,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 346
+  "daysToClose": 345
  },
  {
   "id": "357339",
@@ -2652,7 +2652,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 366
+  "daysToClose": 365
  },
  {
   "id": "357340",
@@ -2664,7 +2664,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 366
+  "daysToClose": 365
  },
  {
   "id": "357330",
@@ -2674,7 +2674,7 @@
    "Research or research-training grant (R33); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 366
+  "daysToClose": 365
  },
  {
   "id": "357337",
@@ -2686,7 +2686,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 366
+  "daysToClose": 365
  },
  {
   "id": "357334",
@@ -2698,7 +2698,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 366
+  "daysToClose": 365
  },
  {
   "id": "357462",
@@ -2708,7 +2708,7 @@
    "Research or research-training grant; the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 380
+  "daysToClose": 379
  },
  {
   "id": "356815",
@@ -2720,7 +2720,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 380
+  "daysToClose": 379
  },
  {
   "id": "357004",
@@ -2732,7 +2732,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 380
+  "daysToClose": 379
  },
  {
   "id": "356691",
@@ -2744,7 +2744,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 380
+  "daysToClose": 379
  },
  {
   "id": "356893",
@@ -2756,7 +2756,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 381
+  "daysToClose": 380
  },
  {
   "id": "356920",
@@ -2768,7 +2768,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 381
+  "daysToClose": 380
  },
  {
   "id": "356907",
@@ -2780,7 +2780,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 381
+  "daysToClose": 380
  },
  {
   "id": "357308",
@@ -2792,7 +2792,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 381
+  "daysToClose": 380
  },
  {
   "id": "357568",
@@ -2804,7 +2804,7 @@
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify"
   ],
-  "daysToClose": 381
+  "daysToClose": 380
  },
  {
   "id": "357112",
@@ -2816,7 +2816,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 381
+  "daysToClose": 380
  },
  {
   "id": "357010",
@@ -2828,7 +2828,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 381
+  "daysToClose": 380
  },
  {
   "id": "357015",
@@ -2840,7 +2840,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 381
+  "daysToClose": 380
  },
  {
   "id": "357034",
@@ -2852,7 +2852,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 381
+  "daysToClose": 380
  },
  {
   "id": "357138",
@@ -2862,7 +2862,7 @@
    "Research or research-training grant (R21); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 381
+  "daysToClose": 380
  },
  {
   "id": "357072",
@@ -2874,7 +2874,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 381
+  "daysToClose": 380
  },
  {
   "id": "356341",
@@ -2884,7 +2884,7 @@
    "Research or research-training grant (R01); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 381
+  "daysToClose": 380
  },
  {
   "id": "356874",
@@ -2896,7 +2896,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 381
+  "daysToClose": 380
  },
  {
   "id": "357341",
@@ -2908,7 +2908,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 381
+  "daysToClose": 380
  },
  {
   "id": "357282",
@@ -2921,7 +2921,7 @@
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "No award ceiling listed"
   ],
-  "daysToClose": 381
+  "daysToClose": 380
  },
  {
   "id": "357002",
@@ -2931,7 +2931,7 @@
    "Research or research-training grant (R01); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 381
+  "daysToClose": 380
  },
  {
   "id": "357511",
@@ -2941,7 +2941,7 @@
    "Research or research-training grant (K22); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 381
+  "daysToClose": 380
  },
  {
   "id": "356924",
@@ -2953,7 +2953,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 381
+  "daysToClose": 380
  },
  {
   "id": "357201",
@@ -2965,7 +2965,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 381
+  "daysToClose": 380
  },
  {
   "id": "357157",
@@ -2975,7 +2975,7 @@
    "Research or research-training grant (R03); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 381
+  "daysToClose": 380
  },
  {
   "id": "357003",
@@ -2985,7 +2985,7 @@
    "Research or research-training grant (R01); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 381
+  "daysToClose": 380
  },
  {
   "id": "357458",
@@ -2997,7 +2997,7 @@
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify"
   ],
-  "daysToClose": 381
+  "daysToClose": 380
  },
  {
   "id": "357345",
@@ -3007,7 +3007,7 @@
    "Research or research-training grant (R21); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 381
+  "daysToClose": 380
  },
  {
   "id": "357386",
@@ -3019,7 +3019,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 381
+  "daysToClose": 380
  },
  {
   "id": "357030",
@@ -3031,7 +3031,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 381
+  "daysToClose": 380
  },
  {
   "id": "357342",
@@ -3043,7 +3043,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 381
+  "daysToClose": 380
  },
  {
   "id": "357382",
@@ -3055,7 +3055,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 381
+  "daysToClose": 380
  },
  {
   "id": "356909",
@@ -3067,7 +3067,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 381
+  "daysToClose": 380
  },
  {
   "id": "356637",
@@ -3079,7 +3079,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 381
+  "daysToClose": 380
  },
  {
   "id": "356342",
@@ -3091,7 +3091,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 381
+  "daysToClose": 380
  },
  {
   "id": "357192",
@@ -3103,7 +3103,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 381
+  "daysToClose": 380
  },
  {
   "id": "357805",
@@ -3113,7 +3113,7 @@
    "Research or research-training grant; the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 381
+  "daysToClose": 380
  },
  {
   "id": "358116",
@@ -3123,7 +3123,7 @@
    "Research or research-training grant (R03); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 381
+  "daysToClose": 380
  },
  {
   "id": "357963",
@@ -3133,7 +3133,7 @@
    "Research or research-training grant (R01); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 381
+  "daysToClose": 380
  },
  {
   "id": "357550",
@@ -3145,7 +3145,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 381
+  "daysToClose": 380
  },
  {
   "id": "357627",
@@ -3157,7 +3157,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 381
+  "daysToClose": 380
  },
  {
   "id": "358114",
@@ -3169,7 +3169,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 381
+  "daysToClose": 380
  },
  {
   "id": "358118",
@@ -3179,7 +3179,7 @@
    "Research or research-training grant (R34); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 381
+  "daysToClose": 380
  },
  {
   "id": "357651",
@@ -3191,7 +3191,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 381
+  "daysToClose": 380
  },
  {
   "id": "357946",
@@ -3203,7 +3203,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 381
+  "daysToClose": 380
  },
  {
   "id": "357947",
@@ -3213,7 +3213,7 @@
    "Research or research-training grant (R34); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 381
+  "daysToClose": 380
  },
  {
   "id": "357962",
@@ -3223,7 +3223,7 @@
    "Research or research-training grant (R01); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 381
+  "daysToClose": 380
  },
  {
   "id": "357379",
@@ -3235,7 +3235,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 381
+  "daysToClose": 380
  },
  {
   "id": "357346",
@@ -3247,7 +3247,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 381
+  "daysToClose": 380
  },
  {
   "id": "357809",
@@ -3259,7 +3259,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 381
+  "daysToClose": 380
  },
  {
   "id": "356236",
@@ -3271,7 +3271,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 381
+  "daysToClose": 380
  },
  {
   "id": "357309",
@@ -3283,7 +3283,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 381
+  "daysToClose": 380
  },
  {
   "id": "356923",
@@ -3295,7 +3295,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 381
+  "daysToClose": 380
  },
  {
   "id": "357206",
@@ -3305,7 +3305,7 @@
    "Research or research-training grant (R03); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 381
+  "daysToClose": 380
  },
  {
   "id": "357812",
@@ -3317,7 +3317,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 381
+  "daysToClose": 380
  },
  {
   "id": "357807",
@@ -3329,7 +3329,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 381
+  "daysToClose": 380
  },
  {
   "id": "357813",
@@ -3341,7 +3341,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 381
+  "daysToClose": 380
  },
  {
   "id": "359130",
@@ -3353,17 +3353,17 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 384
+  "daysToClose": 383
  },
  {
   "id": "358411",
   "outcome": "drop",
   "droppedBy": "eligibility",
   "reasons": [
-   "Open only to: Native American tribal governments (Federally recognized); Private institutions of higher education; City or township governments; Public and State controlled institutions of higher education; Special district governments; State governments; Native American tribal organizations (other than Federally recognized tribal governments); County governments"
+   "Open only to: Public and State controlled institutions of higher education; Private institutions of higher education; County governments; City or township governments; Native American tribal governments (Federally recognized); State governments; Special district governments; Native American tribal organizations (other than Federally recognized tribal governments)"
   ],
   "flags": [],
-  "daysToClose": 385
+  "daysToClose": 384
  },
  {
   "id": "359701",
@@ -3374,7 +3374,7 @@
    "Smallest award $2,000,000 is above the $1,500,000 the org can manage"
   ],
   "flags": [],
-  "daysToClose": 399
+  "daysToClose": 398
  },
  {
   "id": "362278",
@@ -3384,7 +3384,7 @@
    "Research or research-training grant (U42); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 399
+  "daysToClose": 398
  },
  {
   "id": "358823",
@@ -3396,7 +3396,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 402
+  "daysToClose": 401
  },
  {
   "id": "334972",
@@ -3408,7 +3408,7 @@
   "flags": [
    "Requires cost sharing or match"
   ],
-  "daysToClose": 405
+  "daysToClose": 404
  },
  {
   "id": "334971",
@@ -3420,7 +3420,7 @@
   "flags": [
    "Requires cost sharing or match"
   ],
-  "daysToClose": 405
+  "daysToClose": 404
  },
  {
   "id": "360007",
@@ -3432,7 +3432,7 @@
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify"
   ],
-  "daysToClose": 413
+  "daysToClose": 412
  },
  {
   "id": "360546",
@@ -3444,7 +3444,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 416
+  "daysToClose": 415
  },
  {
   "id": "359154",
@@ -3456,7 +3456,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 422
+  "daysToClose": 421
  },
  {
   "id": "359019",
@@ -3468,7 +3468,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 422
+  "daysToClose": 421
  },
  {
   "id": "358967",
@@ -3480,7 +3480,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 435
+  "daysToClose": 434
  },
  {
   "id": "362034",
@@ -3488,7 +3488,7 @@
   "droppedBy": null,
   "reasons": [],
   "flags": [],
-  "daysToClose": 496
+  "daysToClose": 495
  },
  {
   "id": "357140",
@@ -3500,7 +3500,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 499
+  "daysToClose": 498
  },
  {
   "id": "358828",
@@ -3512,7 +3512,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 502
+  "daysToClose": 501
  },
  {
   "id": "358831",
@@ -3524,7 +3524,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 502
+  "daysToClose": 501
  },
  {
   "id": "358832",
@@ -3536,7 +3536,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 502
+  "daysToClose": 501
  },
  {
   "id": "358848",
@@ -3548,7 +3548,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 502
+  "daysToClose": 501
  },
  {
   "id": "358833",
@@ -3560,7 +3560,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 502
+  "daysToClose": 501
  },
  {
   "id": "358830",
@@ -3572,7 +3572,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 502
+  "daysToClose": 501
  },
  {
   "id": "357996",
@@ -3584,7 +3584,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 502
+  "daysToClose": 501
  },
  {
   "id": "357943",
@@ -3594,7 +3594,7 @@
    "Research or research-training grant (R01); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 502
+  "daysToClose": 501
  },
  {
   "id": "358816",
@@ -3604,7 +3604,7 @@
    "Research or research-training grant (P20); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 502
+  "daysToClose": 501
  },
  {
   "id": "359942",
@@ -3616,7 +3616,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 503
+  "daysToClose": 502
  },
  {
   "id": "355044",
@@ -3628,7 +3628,7 @@
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify"
   ],
-  "daysToClose": 507
+  "daysToClose": 506
  },
  {
   "id": "360008",
@@ -3640,7 +3640,7 @@
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify"
   ],
-  "daysToClose": 511
+  "daysToClose": 510
  },
  {
   "id": "360574",
@@ -3652,7 +3652,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 520
+  "daysToClose": 519
  },
  {
   "id": "358935",
@@ -3662,7 +3662,7 @@
    "Research or research-training grant; the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 521
+  "daysToClose": 520
  },
  {
   "id": "359862",
@@ -3674,7 +3674,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 521
+  "daysToClose": 520
  },
  {
   "id": "359155",
@@ -3686,7 +3686,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 533
+  "daysToClose": 532
  },
  {
   "id": "360909",
@@ -3698,7 +3698,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 538
+  "daysToClose": 537
  },
  {
   "id": "360654",
@@ -3708,7 +3708,7 @@
    "Research or research-training grant (R01); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 541
+  "daysToClose": 540
  },
  {
   "id": "360655",
@@ -3720,7 +3720,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 541
+  "daysToClose": 540
  },
  {
   "id": "360653",
@@ -3730,7 +3730,7 @@
    "Research or research-training grant (R21); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 541
+  "daysToClose": 540
  },
  {
   "id": "361518",
@@ -3742,7 +3742,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 542
+  "daysToClose": 541
  },
  {
   "id": "360398",
@@ -3752,7 +3752,7 @@
    "Research or research-training grant; the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 549
+  "daysToClose": 548
  },
  {
   "id": "360882",
@@ -3762,7 +3762,7 @@
    "Research or research-training grant (S10); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 557
+  "daysToClose": 556
  },
  {
   "id": "360532",
@@ -3772,7 +3772,7 @@
    "Research or research-training grant (S10); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 557
+  "daysToClose": 556
  },
  {
   "id": "359146",
@@ -3785,7 +3785,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 563
+  "daysToClose": 562
  },
  {
   "id": "361187",
@@ -3795,7 +3795,7 @@
    "Research or research-training grant; the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 563
+  "daysToClose": 562
  },
  {
   "id": "359940",
@@ -3805,7 +3805,7 @@
    "Research or research-training grant (R03); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 572
+  "daysToClose": 571
  },
  {
   "id": "359645",
@@ -3817,7 +3817,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 576
+  "daysToClose": 575
  },
  {
   "id": "358937",
@@ -3827,7 +3827,7 @@
    "Research or research-training grant; the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 608
+  "daysToClose": 607
  },
  {
   "id": "359696",
@@ -3837,7 +3837,7 @@
    "Research or research-training grant (R01); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 608
+  "daysToClose": 607
  },
  {
   "id": "358879",
@@ -3849,7 +3849,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 612
+  "daysToClose": 611
  },
  {
   "id": "347990",
@@ -3859,7 +3859,7 @@
    "Research or research-training grant (U18); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 622
+  "daysToClose": 621
  },
  {
   "id": "358875",
@@ -3870,7 +3870,7 @@
    "Open only to: Public and State controlled institutions of higher education; Private institutions of higher education"
   ],
   "flags": [],
-  "daysToClose": 625
+  "daysToClose": 624
  },
  {
   "id": "358829",
@@ -3878,10 +3878,10 @@
   "droppedBy": "scope",
   "reasons": [
    "Research or research-training grant (R16); the org does not run research",
-   "Open only to: Private institutions of higher education; Public and State controlled institutions of higher education"
+   "Open only to: Public and State controlled institutions of higher education; Private institutions of higher education"
   ],
   "flags": [],
-  "daysToClose": 625
+  "daysToClose": 624
  },
  {
   "id": "357067",
@@ -3893,7 +3893,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 625
+  "daysToClose": 624
  },
  {
   "id": "358024",
@@ -3905,7 +3905,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 625
+  "daysToClose": 624
  },
  {
   "id": "359861",
@@ -3917,7 +3917,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 643
+  "daysToClose": 642
  },
  {
   "id": "360918",
@@ -3929,7 +3929,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 643
+  "daysToClose": 642
  },
  {
   "id": "359650",
@@ -3940,7 +3940,7 @@
    "Open only to: Public and State controlled institutions of higher education; Private institutions of higher education"
   ],
   "flags": [],
-  "daysToClose": 643
+  "daysToClose": 642
  },
  {
   "id": "358991",
@@ -3952,7 +3952,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 643
+  "daysToClose": 642
  },
  {
   "id": "359646",
@@ -3964,7 +3964,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 644
+  "daysToClose": 643
  },
  {
   "id": "359648",
@@ -3976,7 +3976,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 646
+  "daysToClose": 645
  },
  {
   "id": "360385",
@@ -3986,7 +3986,7 @@
    "Research or research-training grant; the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 646
+  "daysToClose": 645
  },
  {
   "id": "360947",
@@ -3998,7 +3998,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 650
+  "daysToClose": 649
  },
  {
   "id": "358859",
@@ -4010,7 +4010,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 654
+  "daysToClose": 653
  },
  {
   "id": "361833",
@@ -4022,7 +4022,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 657
+  "daysToClose": 656
  },
  {
   "id": "361287",
@@ -4032,7 +4032,7 @@
    "Research or research-training grant (U01); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 658
+  "daysToClose": 657
  },
  {
   "id": "359676",
@@ -4045,7 +4045,7 @@
   "flags": [
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify"
   ],
-  "daysToClose": 661
+  "daysToClose": 660
  },
  {
   "id": "361205",
@@ -4057,7 +4057,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 661
+  "daysToClose": 660
  },
  {
   "id": "359945",
@@ -4067,7 +4067,7 @@
    "Research or research-training grant (R21); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 668
+  "daysToClose": 667
  },
  {
   "id": "355417",
@@ -4078,7 +4078,7 @@
    "Smallest award $4,500,000 is above the $1,500,000 the org can manage"
   ],
   "flags": [],
-  "daysToClose": 674
+  "daysToClose": 673
  },
  {
   "id": "355722",
@@ -4088,7 +4088,7 @@
    "Research or research-training grant (T03); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 674
+  "daysToClose": 673
  },
  {
   "id": "358938",
@@ -4100,7 +4100,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 681
+  "daysToClose": 680
  },
  {
   "id": "358851",
@@ -4112,7 +4112,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 681
+  "daysToClose": 680
  },
  {
   "id": "358850",
@@ -4124,7 +4124,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 681
+  "daysToClose": 680
  },
  {
   "id": "357937",
@@ -4134,7 +4134,7 @@
    "Research or research-training grant (R01); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 684
+  "daysToClose": 683
  },
  {
   "id": "359695",
@@ -4144,7 +4144,7 @@
    "Research or research-training grant (R01); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 684
+  "daysToClose": 683
  },
  {
   "id": "359675",
@@ -4154,7 +4154,7 @@
    "Research or research-training grant (R03); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 686
+  "daysToClose": 685
  },
  {
   "id": "358864",
@@ -4164,7 +4164,7 @@
    "Research or research-training grant; the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 695
+  "daysToClose": 694
  },
  {
   "id": "359725",
@@ -4174,7 +4174,7 @@
    "Research or research-training grant (U01); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 701
+  "daysToClose": 700
  },
  {
   "id": "360368",
@@ -4186,7 +4186,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 709
+  "daysToClose": 708
  },
  {
   "id": "360364",
@@ -4196,7 +4196,7 @@
    "Research or research-training grant (S10); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 766
+  "daysToClose": 765
  },
  {
   "id": "360446",
@@ -4208,7 +4208,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 769
+  "daysToClose": 768
  },
  {
   "id": "360593",
@@ -4220,7 +4220,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 777
+  "daysToClose": 776
  },
  {
   "id": "360402",
@@ -4232,7 +4232,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 779
+  "daysToClose": 778
  },
  {
   "id": "362672",
@@ -4244,7 +4244,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 780
+  "daysToClose": 779
  },
  {
   "id": "362276",
@@ -4256,7 +4256,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 786
+  "daysToClose": 785
  },
  {
   "id": "359161",
@@ -4268,7 +4268,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 791
+  "daysToClose": 790
  },
  {
   "id": "362277",
@@ -4280,7 +4280,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 791
+  "daysToClose": 790
  },
  {
   "id": "359152",
@@ -4290,7 +4290,7 @@
    "Research or research-training grant (P30); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 800
+  "daysToClose": 799
  },
  {
   "id": "359004",
@@ -4300,7 +4300,7 @@
    "Research or research-training grant (R01); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 804
+  "daysToClose": 803
  },
  {
   "id": "359003",
@@ -4310,7 +4310,7 @@
    "Research or research-training grant (R01); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 804
+  "daysToClose": 803
  },
  {
   "id": "360404",
@@ -4322,7 +4322,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 808
+  "daysToClose": 807
  },
  {
   "id": "356197",
@@ -4334,7 +4334,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 811
+  "daysToClose": 810
  },
  {
   "id": "360553",
@@ -4346,7 +4346,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 815
+  "daysToClose": 814
  },
  {
   "id": "359758",
@@ -4360,7 +4360,7 @@
    "No award ceiling listed",
    "Requires cost sharing or match"
   ],
-  "daysToClose": 835
+  "daysToClose": 834
  },
  {
   "id": "359669",
@@ -4372,7 +4372,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 835
+  "daysToClose": 834
  },
  {
   "id": "359702",
@@ -4384,7 +4384,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 838
+  "daysToClose": 837
  },
  {
   "id": "360554",
@@ -4396,7 +4396,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 847
+  "daysToClose": 846
  },
  {
   "id": "361160",
@@ -4408,7 +4408,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 865
+  "daysToClose": 864
  },
  {
   "id": "361159",
@@ -4420,7 +4420,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 865
+  "daysToClose": 864
  },
  {
   "id": "360583",
@@ -4432,7 +4432,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 867
+  "daysToClose": 866
  },
  {
   "id": "360581",
@@ -4444,7 +4444,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 867
+  "daysToClose": 866
  },
  {
   "id": "359692",
@@ -4456,7 +4456,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 885
+  "daysToClose": 884
  },
  {
   "id": "359703",
@@ -4468,7 +4468,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 885
+  "daysToClose": 884
  },
  {
   "id": "360613",
@@ -4480,7 +4480,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 885
+  "daysToClose": 884
  },
  {
   "id": "359157",
@@ -4492,7 +4492,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 885
+  "daysToClose": 884
  },
  {
   "id": "361279",
@@ -4504,7 +4504,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 885
+  "daysToClose": 884
  },
  {
   "id": "360869",
@@ -4516,7 +4516,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 885
+  "daysToClose": 884
  },
  {
   "id": "359827",
@@ -4526,7 +4526,7 @@
    "Research or research-training grant (R24); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 885
+  "daysToClose": 884
  },
  {
   "id": "360611",
@@ -4538,7 +4538,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 886
+  "daysToClose": 885
  },
  {
   "id": "360883",
@@ -4550,7 +4550,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 890
+  "daysToClose": 889
  },
  {
   "id": "360873",
@@ -4562,7 +4562,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 911
+  "daysToClose": 910
  },
  {
   "id": "361448",
@@ -4574,7 +4574,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 917
+  "daysToClose": 916
  },
  {
   "id": "360642",
@@ -4586,7 +4586,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 918
+  "daysToClose": 917
  },
  {
   "id": "359091",
@@ -4598,7 +4598,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 926
+  "daysToClose": 925
  },
  {
   "id": "360160",
@@ -4608,7 +4608,7 @@
    "Research or research-training grant (U01); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 926
+  "daysToClose": 925
  },
  {
   "id": "359859",
@@ -4620,7 +4620,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 926
+  "daysToClose": 925
  },
  {
   "id": "359946",
@@ -4630,7 +4630,7 @@
    "Research or research-training grant (U01); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 926
+  "daysToClose": 925
  },
  {
   "id": "360543",
@@ -4640,7 +4640,7 @@
    "Research or research-training grant (R01); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 926
+  "daysToClose": 925
  },
  {
   "id": "362581",
@@ -4652,7 +4652,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 933
+  "daysToClose": 932
  },
  {
   "id": "361251",
@@ -4664,7 +4664,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 933
+  "daysToClose": 932
  },
  {
   "id": "358824",
@@ -4676,7 +4676,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 937
+  "daysToClose": 936
  },
  {
   "id": "361204",
@@ -4686,7 +4686,7 @@
    "Research or research-training grant (R34); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 937
+  "daysToClose": 936
  },
  {
   "id": "362576",
@@ -4699,7 +4699,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 988
+  "daysToClose": 987
  },
  {
   "id": "362577",
@@ -4712,7 +4712,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 988
+  "daysToClose": 987
  },
  {
   "id": "360541",
@@ -4724,7 +4724,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 1008
+  "daysToClose": 1007
  },
  {
   "id": "361394",
@@ -4736,7 +4736,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 1008
+  "daysToClose": 1007
  },
  {
   "id": "361426",
@@ -4746,7 +4746,7 @@
    "Research or research-training grant (P30); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 1008
+  "daysToClose": 1007
  },
  {
   "id": "361439",
@@ -4758,7 +4758,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 1008
+  "daysToClose": 1007
  },
  {
   "id": "362722",
@@ -4768,7 +4768,7 @@
    "Research or research-training grant (P41); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 1008
+  "daysToClose": 1007
  },
  {
   "id": "361322",
@@ -4780,7 +4780,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 1009
+  "daysToClose": 1008
  },
  {
   "id": "361369",
@@ -4790,7 +4790,7 @@
    "Research or research-training grant (R61); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 1014
+  "daysToClose": 1013
  },
  {
   "id": "361370",
@@ -4800,7 +4800,7 @@
    "Research or research-training grant (R61); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 1014
+  "daysToClose": 1013
  },
  {
   "id": "361438",
@@ -4812,7 +4812,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 1024
+  "daysToClose": 1023
  },
  {
   "id": "359073",
@@ -4824,7 +4824,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 1028
+  "daysToClose": 1027
  },
  {
   "id": "361275",
@@ -4834,7 +4834,7 @@
    "Research or research-training grant (U01); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 1049
+  "daysToClose": 1048
  },
  {
   "id": "360675",
@@ -4846,7 +4846,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 1049
+  "daysToClose": 1048
  },
  {
   "id": "361522",
@@ -4858,7 +4858,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 1051
+  "daysToClose": 1050
  },
  {
   "id": "362108",
@@ -4870,7 +4870,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 1053
+  "daysToClose": 1052
  },
  {
   "id": "360545",
@@ -4882,7 +4882,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 1060
+  "daysToClose": 1059
  },
  {
   "id": "359941",
@@ -4892,7 +4892,7 @@
    "Research or research-training grant (R33); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 1060
+  "daysToClose": 1059
  },
  {
   "id": "360946",
@@ -4904,7 +4904,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 1060
+  "daysToClose": 1059
  },
  {
   "id": "360646",
@@ -4914,7 +4914,7 @@
    "Research or research-training grant; the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 1130
+  "daysToClose": 1129
  },
  {
   "id": "360639",
@@ -4926,7 +4926,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 1169
+  "daysToClose": 1168
  },
  {
   "id": "362101",
@@ -4936,7 +4936,7 @@
    "Research or research-training grant (R34); the org does not run research"
   ],
   "flags": [],
-  "daysToClose": 1180
+  "daysToClose": 1179
  },
  {
   "id": "363052",
@@ -4948,7 +4948,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 1255
+  "daysToClose": 1254
  },
  {
   "id": "350584",
@@ -4961,7 +4961,7 @@
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "No award ceiling listed"
   ],
-  "daysToClose": 1378
+  "daysToClose": 1377
  },
  {
   "id": "350628",
@@ -4974,7 +4974,7 @@
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "No award ceiling listed"
   ],
-  "daysToClose": 1378
+  "daysToClose": 1377
  },
  {
   "id": "350650",
@@ -4987,7 +4987,7 @@
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "No award ceiling listed"
   ],
-  "daysToClose": 1378
+  "daysToClose": 1377
  },
  {
   "id": "350649",
@@ -5000,7 +5000,7 @@
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "No award ceiling listed"
   ],
-  "daysToClose": 1378
+  "daysToClose": 1377
  },
  {
   "id": "350648",
@@ -5013,7 +5013,7 @@
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "No award ceiling listed"
   ],
-  "daysToClose": 1378
+  "daysToClose": 1377
  },
  {
   "id": "350645",
@@ -5026,7 +5026,7 @@
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "No award ceiling listed"
   ],
-  "daysToClose": 1378
+  "daysToClose": 1377
  },
  {
   "id": "350651",
@@ -5039,7 +5039,7 @@
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "No award ceiling listed"
   ],
-  "daysToClose": 1378
+  "daysToClose": 1377
  },
  {
   "id": "350630",
@@ -5052,7 +5052,7 @@
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "No award ceiling listed"
   ],
-  "daysToClose": 1378
+  "daysToClose": 1377
  },
  {
   "id": "350647",
@@ -5065,7 +5065,7 @@
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "No award ceiling listed"
   ],
-  "daysToClose": 1378
+  "daysToClose": 1377
  },
  {
   "id": "350656",
@@ -5078,7 +5078,7 @@
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "No award ceiling listed"
   ],
-  "daysToClose": 1378
+  "daysToClose": 1377
  },
  {
   "id": "350654",
@@ -5091,7 +5091,7 @@
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "No award ceiling listed"
   ],
-  "daysToClose": 1378
+  "daysToClose": 1377
  },
  {
   "id": "350653",
@@ -5104,7 +5104,7 @@
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "No award ceiling listed"
   ],
-  "daysToClose": 1378
+  "daysToClose": 1377
  },
  {
   "id": "350652",
@@ -5117,7 +5117,7 @@
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "No award ceiling listed"
   ],
-  "daysToClose": 1378
+  "daysToClose": 1377
  },
  {
   "id": "350655",
@@ -5130,7 +5130,7 @@
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "No award ceiling listed"
   ],
-  "daysToClose": 1378
+  "daysToClose": 1377
  },
  {
   "id": "350582",
@@ -5143,7 +5143,7 @@
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "No award ceiling listed"
   ],
-  "daysToClose": 1378
+  "daysToClose": 1377
  },
  {
   "id": "361380",
@@ -5155,7 +5155,7 @@
   "flags": [
    "No award ceiling listed"
   ],
-  "daysToClose": 1440
+  "daysToClose": 1439
  },
  {
   "id": "355211",
@@ -5168,7 +5168,7 @@
    "Eligibility is 'Others (see text)'; confirm nonprofits qualify",
    "Requires cost sharing or match"
   ],
-  "daysToClose": 26308
+  "daysToClose": 26307
  },
  {
   "id": "58617",
