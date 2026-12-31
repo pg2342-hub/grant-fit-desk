@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "steps": [
     {
       "step": "posted",
-      "count": 454
+      "count": 451
     },
     {
       "step": "scope",
-      "count": 36
+      "count": 33
     },
     {
       "step": "eligibility",
-      "count": 31
+      "count": 28
     },
     {
       "step": "deadline",
